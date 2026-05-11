@@ -1,0 +1,228 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8006",
+            "descr": "Continuing Colloquium in Microbiology",
+            "crse_id": "024123",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8040",
+            "descr": "Fundamentals in Cancer Biology",
+            "crse_id": "024115",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8042",
+            "descr": "Advanced Topics in Cancer",
+            "crse_id": "038109",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8044",
+            "descr": "Fundamentals in Cancer Biology II",
+            "crse_id": "042503",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8200",
+            "descr": "Building Blocks of the Immune System",
+            "crse_id": "024107",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8202",
+            "descr": "Integration and Diversification of the Immune System",
+            "crse_id": "024116",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8204",
+            "descr": "Current Methods in Immunology",
+            "crse_id": "024117",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8341",
+            "descr": "Biological Threats and Public Health",
+            "crse_id": "024121",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8400",
+            "descr": "Molecular Principles of Bacteriology and Virology",
+            "crse_id": "042499",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8401",
+            "descr": "Microbial Pathogenesis",
+            "crse_id": "024112",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8402",
+            "descr": "Microbial Pathogenesis Proposal Preparation",
+            "crse_id": "042344",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8410",
+            "descr": "Advanced Topics in Virology",
+            "crse_id": "044313",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9995",
+            "descr": "Research in Microbiology, Immunology and Infectious Diseases",
+            "crse_id": "024210",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9999",
+            "descr": "Non-Topical Research",
+            "crse_id": "024216",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

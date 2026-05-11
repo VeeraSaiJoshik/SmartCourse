@@ -1,0 +1,356 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7200",
+            "descr": "Enterprise Analytics: Customers, Products, and Markets",
+            "crse_id": "045272",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7201",
+            "descr": "Enterprise Strategy",
+            "crse_id": "015394",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7202",
+            "descr": "Enterprise Analytics III: Financial Decision Making",
+            "crse_id": "045275",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7203",
+            "descr": "Enterprise Decision Analysis",
+            "crse_id": "045274",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7204",
+            "descr": "Marketing Analytics",
+            "crse_id": "045276",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7205",
+            "descr": "Data Analytics I",
+            "crse_id": "045278",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7206",
+            "descr": "Storytelling with Data",
+            "crse_id": "045279",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7207",
+            "descr": "Leadership II: Strategy Consulting",
+            "crse_id": "045280",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7208",
+            "descr": "Customer Analytics",
+            "crse_id": "045277",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7209",
+            "descr": "Data Analytics II: Predictive Analytics and Machine Learning",
+            "crse_id": "045281",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7212",
+            "descr": "Databases and Structured Data Management",
+            "crse_id": "045282",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7213",
+            "descr": "Leadership III: Decision Making",
+            "crse_id": "045283",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7214",
+            "descr": "Prototyping & Product Development",
+            "crse_id": "045284",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7215",
+            "descr": "Data Analytics III: Deep Learning, Transformers, and Generative AI",
+            "crse_id": "045288",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7216",
+            "descr": "Managing Big Data",
+            "crse_id": "045287",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7217",
+            "descr": "Leading with Agile",
+            "crse_id": "045289",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7218",
+            "descr": "Capstone I: Solution Design",
+            "crse_id": "045286",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7219",
+            "descr": "Capstone II: Business Impact",
+            "crse_id": "045285",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7221",
+            "descr": "Capstone Project III: Presentation/ Management Communication",
+            "crse_id": "045292",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7222",
+            "descr": "Analytics Project Management",
+            "crse_id": "045293",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7224",
+            "descr": "Business Ethics and the Digital Age",
+            "crse_id": "045271",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7500",
+            "descr": "Topics in Business Analytics",
+            "crse_id": "047340",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in Poetry Writing",
+            "crse_id": "039155",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-05-03",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

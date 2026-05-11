@@ -1,0 +1,100 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5300",
+            "descr": "Foundations of Leadership",
+            "crse_id": "044292",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5310",
+            "descr": "Strategic Leadership",
+            "crse_id": "044297",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5320",
+            "descr": "Organizational Leadership",
+            "crse_id": "044293",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5330",
+            "descr": "Communication and Team Development",
+            "crse_id": "004346",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-08-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5340",
+            "descr": "Financial Management for Leaders",
+            "crse_id": "004345",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5500",
+            "descr": "Contemporary Issues in Leadership",
+            "crse_id": "047810",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-11-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

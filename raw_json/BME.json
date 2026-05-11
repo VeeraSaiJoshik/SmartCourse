@@ -1,0 +1,948 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1501",
+            "descr": "Special Topics",
+            "crse_id": "043789",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-12-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2000",
+            "descr": "Biomedical Engineering Design and Discovery",
+            "crse_id": "004058",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-02-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2101",
+            "descr": "Physiology I for Engineers",
+            "crse_id": "004059",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2102",
+            "descr": "Physiology II",
+            "crse_id": "004060",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2104",
+            "descr": "Cell and Molecular Biology for Engineers",
+            "crse_id": "004061",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2220",
+            "descr": "Biomechanics",
+            "crse_id": "004068",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2315",
+            "descr": "Computational Biomedical Engineering",
+            "crse_id": "004067",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3030",
+            "descr": "Design and Innovation in Medicine",
+            "crse_id": "044047",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3040",
+            "descr": "Regulation & Design of Biomedical Products",
+            "crse_id": "047038",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3080",
+            "descr": "Biomedical Engineering Integrated Design and Experimental Analysis (IDEAS)",
+            "crse_id": "004070",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3090",
+            "descr": "Biomedical Engineering Integrated Design and Experimental Analysis (IDEAS)",
+            "crse_id": "004071",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3240",
+            "descr": "Biotransport",
+            "crse_id": "004069",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3310",
+            "descr": "Biomedical Systems Analysis and Design",
+            "crse_id": "004066",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3636",
+            "descr": "Neural Network Models of Cognition and Brain Computation",
+            "crse_id": "037391",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4063",
+            "descr": "Biomedical Engineering Capstone Design I",
+            "crse_id": "004083",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4064",
+            "descr": "Biomedical Engineering Capstone Design II",
+            "crse_id": "004084",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4280",
+            "descr": "Motion Biomechanics",
+            "crse_id": "004078",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4290",
+            "descr": "Stem Cell Engineering",
+            "crse_id": "047033",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4315",
+            "descr": "Systems Bioengineering",
+            "crse_id": "046422",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-12-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4350",
+            "descr": "Biomedical Engineering Data Science",
+            "crse_id": "046421",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4360",
+            "descr": "Molecular Data Science",
+            "crse_id": "046953",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-11",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4370",
+            "descr": "Quantitative Biological Reasoning",
+            "crse_id": "046584",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4380",
+            "descr": "Microbial Biomedical Engineering",
+            "crse_id": "047031",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4390",
+            "descr": "Bioreaction Kinetics: Biomedical & Pharmacological Perspectives",
+            "crse_id": "047032",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4414",
+            "descr": "Biomaterials",
+            "crse_id": "004075",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4417",
+            "descr": "Tissue Engineering",
+            "crse_id": "004076",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4550",
+            "descr": "Special Topics in Biomedical Engineering",
+            "crse_id": "004090",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4641",
+            "descr": "Bioelectricity",
+            "crse_id": "004079",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4783",
+            "descr": "Medical Imaging Modalities",
+            "crse_id": "004085",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4806",
+            "descr": "Biomedical Applications of Genetic Engineering",
+            "crse_id": "004073",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4890",
+            "descr": "Nanomedicine",
+            "crse_id": "004088",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4993",
+            "descr": "Independent Study",
+            "crse_id": "004092",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4995",
+            "descr": "Biomedical Engineering Advanced Projects",
+            "crse_id": "004081",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6001",
+            "descr": "Cell and Molecular Physiology for Engineers",
+            "crse_id": "047334",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-03-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6002",
+            "descr": "Organ-Level Physiology for Engineers",
+            "crse_id": "047335",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-03-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6003",
+            "descr": "Biostatistical Analysis and Experimental Design",
+            "crse_id": "047336",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6004",
+            "descr": "Signals and Systems Analysis for Biomedical Applications",
+            "crse_id": "047337",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-03-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6005",
+            "descr": "Research Fundamentals for Biomedical Engineers",
+            "crse_id": "047338",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-03-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6006",
+            "descr": "Biomedical Data Science and Analytics",
+            "crse_id": "047339",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-03-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6030",
+            "descr": "Design and Innovation in Medicine",
+            "crse_id": "044048",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6056",
+            "descr": "Going Pro, Professional Development in Biomedical Engineering",
+            "crse_id": "044975",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6060",
+            "descr": "Biomedical Innovation",
+            "crse_id": "040984",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6101",
+            "descr": "Physiology I for Engineers",
+            "crse_id": "004122",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6280",
+            "descr": "Motion Biomechanics",
+            "crse_id": "004132",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6310",
+            "descr": "Computation and Modeling in Biomedical Engineering",
+            "crse_id": "004127",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6311",
+            "descr": "Research Fundamentals",
+            "crse_id": "004128",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6315",
+            "descr": "Systems Bioengineering",
+            "crse_id": "046242",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6550",
+            "descr": "Special Topics in Biomedical Engineering",
+            "crse_id": "004145",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6705",
+            "descr": "Recent Advances in Public Health Genomics",
+            "crse_id": "046196",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-11-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7370",
+            "descr": "Quantitative Biological Reasonsing",
+            "crse_id": "040983",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-04-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7806",
+            "descr": "Biomedical Applications of Genetic Engineering",
+            "crse_id": "004150",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8000T",
+            "descr": "Non-UVa Transfer/Test Credit Approved",
+            "crse_id": "042473",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8550",
+            "descr": "Advanced Topics in Biomed Engineering",
+            "crse_id": "004173",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-12-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8782",
+            "descr": "Magnetic Resonance Imaging",
+            "crse_id": "004171",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8783",
+            "descr": "Advanced Magnetic Resonance Imaging",
+            "crse_id": "039531",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8900",
+            "descr": "Graduate Teaching Instruction",
+            "crse_id": "004177",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8995",
+            "descr": "Supervised Project Research (GRAD STUDENTS ONLY)",
+            "crse_id": "004175",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8999",
+            "descr": "Master's Research",
+            "crse_id": "004178",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9999",
+            "descr": "Dissertation",
+            "crse_id": "004181",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

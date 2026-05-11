@@ -1,0 +1,2340 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1001T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047781",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1002T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047782",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1003T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047783",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1004T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047784",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1005T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047785",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1006T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047786",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1007T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047787",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1010",
+            "descr": "Introductory Sociology",
+            "crse_id": "035243",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1220",
+            "descr": "Social Problems",
+            "crse_id": "035321",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1559",
+            "descr": "New Course in Sociology",
+            "crse_id": "040502",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1595",
+            "descr": "Special Topics in Social Issues",
+            "crse_id": "035298",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-06-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2010",
+            "descr": "Principles of Sociology",
+            "crse_id": "047895",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-11-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2052",
+            "descr": "Sociology of the Family",
+            "crse_id": "035342",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2055",
+            "descr": "Law and Society",
+            "crse_id": "035345",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2056",
+            "descr": "The Sociology of Culture",
+            "crse_id": "044680",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2230",
+            "descr": "Criminology",
+            "crse_id": "035322",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2241",
+            "descr": "Crime and Punishment in Britain and the United States",
+            "crse_id": "044483",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2280",
+            "descr": "Medical Sociology",
+            "crse_id": "045905",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-02-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2320",
+            "descr": "Gender and Society",
+            "crse_id": "035328",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2410",
+            "descr": "Sociology of Sport\n\n** available as of 08/01/2026",
+            "crse_id": "048644",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2442",
+            "descr": "Systems of Inequality",
+            "crse_id": "040429",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2470",
+            "descr": "American Society and Popular Culture",
+            "crse_id": "035337",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2500",
+            "descr": "Special Topics in Sociology (J Term Course)",
+            "crse_id": "040435",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-11-29",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2520",
+            "descr": "Topics in Death & Dying",
+            "crse_id": "035319",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-09-29",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2559",
+            "descr": "New Course in Sociology",
+            "crse_id": "039373",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-02-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2595",
+            "descr": "Special Topics in Sociology",
+            "crse_id": "041382",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2596",
+            "descr": "Special Topics in Sociology",
+            "crse_id": "041383",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-11-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2630",
+            "descr": "Environment & Society",
+            "crse_id": "044469",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2680",
+            "descr": "Introduction to Demography",
+            "crse_id": "046154",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-10-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2701",
+            "descr": "Health and Welfare in Britain and America: Policy and Practice",
+            "crse_id": "044482",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-11-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2820",
+            "descr": "Sociology of Ignorance",
+            "crse_id": "046732",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-04-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2870",
+            "descr": "Immigration and Society",
+            "crse_id": "046852",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2900",
+            "descr": "Economy & Society",
+            "crse_id": "040817",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-03-29",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3020",
+            "descr": "Introduction to Social Theory",
+            "crse_id": "035372",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3056",
+            "descr": "Culture and Power",
+            "crse_id": "035413",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3100",
+            "descr": "Feminist Theory",
+            "crse_id": "042864",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-09-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3120",
+            "descr": "Sociology Research Methods",
+            "crse_id": "035380",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3130",
+            "descr": "Introduction to Social Statistics",
+            "crse_id": "035381",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-04-24",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3260",
+            "descr": "Prozac Culture",
+            "crse_id": "041336",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3290",
+            "descr": "Sociology of Childhood",
+            "crse_id": "040455",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3310",
+            "descr": "Sociology of Self",
+            "crse_id": "040428",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3320",
+            "descr": "Sociology of the Body",
+            "crse_id": "046838",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3350",
+            "descr": "Drugs in American Society",
+            "crse_id": "047019",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-24",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3371",
+            "descr": "Merit, Privilege and American Higher Education",
+            "crse_id": "041493",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3390",
+            "descr": "Sex, Power, Film",
+            "crse_id": "046863",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3400",
+            "descr": "Gender and Sexuality",
+            "crse_id": "035401",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3410",
+            "descr": "Race and Ethnic Relations",
+            "crse_id": "035402",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3440",
+            "descr": "Chinese Society",
+            "crse_id": "043558",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-11-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3460",
+            "descr": "Future Cities",
+            "crse_id": "046547",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3470",
+            "descr": "Sociology of Development",
+            "crse_id": "035406",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3480",
+            "descr": "Sociology of Globalization",
+            "crse_id": "042633",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-02-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3490",
+            "descr": "Cities and Cultures",
+            "crse_id": "037662",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3510",
+            "descr": "Topics in Applied Data Science",
+            "crse_id": "043757",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-04-03",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in Sociology",
+            "crse_id": "039374",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3595",
+            "descr": "Special Topics in Sociology",
+            "crse_id": "035436",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3596",
+            "descr": "Special Topics in Sociology",
+            "crse_id": "035437",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3640",
+            "descr": "Human Society in History",
+            "crse_id": "043077",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3650",
+            "descr": "Latinxs in US Society",
+            "crse_id": "046864",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3700",
+            "descr": "Health, Illness and Inequality",
+            "crse_id": "043187",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3710",
+            "descr": "Organizations",
+            "crse_id": "039525",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3730",
+            "descr": "Creativity and Innovation: A Sociological Approach",
+            "crse_id": "046261",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-02-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3820",
+            "descr": "Social Movements",
+            "crse_id": "035428",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3860",
+            "descr": "Religion & Secularization",
+            "crse_id": "042463",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-10-03",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4052",
+            "descr": "Sociology of Religious Behavior",
+            "crse_id": "035486",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4054",
+            "descr": "Politics, Power, and Social Change",
+            "crse_id": "035488",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4055",
+            "descr": "Law, Inequality and Social Change",
+            "crse_id": "035489",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4057",
+            "descr": "Family Policy",
+            "crse_id": "035491",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4058",
+            "descr": "Unequal Families",
+            "crse_id": "046240",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4070",
+            "descr": "Sociology of Art",
+            "crse_id": "035444",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4078",
+            "descr": "Racism and Democracy",
+            "crse_id": "046733",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-04-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4100",
+            "descr": "Black Community Life",
+            "crse_id": "035447",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-31",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4140",
+            "descr": "Sociology of Consumption",
+            "crse_id": "035451",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4180",
+            "descr": "The American Dream and Its Limits",
+            "crse_id": "046734",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-04-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4190",
+            "descr": "Gender and Work",
+            "crse_id": "035455",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4230",
+            "descr": "Deviance and Social Control",
+            "crse_id": "035459",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4260",
+            "descr": "Race, Crime and Punishment",
+            "crse_id": "045157",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4280",
+            "descr": "Sociology of Mental Health and Illness",
+            "crse_id": "044174",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4370",
+            "descr": "Hate Groups",
+            "crse_id": "046546",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-09-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4400",
+            "descr": "Sociology of Empires",
+            "crse_id": "046865",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4430",
+            "descr": "Love, Sex and Sociology",
+            "crse_id": "044163",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-03-24",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4480",
+            "descr": "Sociology of Professions",
+            "crse_id": "044871",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-10-02",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4510",
+            "descr": "Topics in Sociology of Work",
+            "crse_id": "035485",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4520",
+            "descr": "Topics in Religion and Society",
+            "crse_id": "044654",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-07-30",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4530",
+            "descr": "Topics in Sociology of Health",
+            "crse_id": "045393",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4540",
+            "descr": "Topics in Politics and Society",
+            "crse_id": "046495",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-04-16",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4550",
+            "descr": "Topics in Ethics and Society",
+            "crse_id": "042455",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in Sociology",
+            "crse_id": "040344",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4560",
+            "descr": "Topics in Sociology of Science and Knowledge",
+            "crse_id": "046797",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-24",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4600",
+            "descr": "Gender and Culture",
+            "crse_id": "035494",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4660",
+            "descr": "Sociology of Power and Authority",
+            "crse_id": "044634",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4690",
+            "descr": "Scientists and Intellectuals in Society",
+            "crse_id": "044883",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-10-03",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4720",
+            "descr": "Nations and Nationalism",
+            "crse_id": "045757",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-10-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4730",
+            "descr": "Race, Ethnicity and Nation from a Global Perspective",
+            "crse_id": "047295",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4740",
+            "descr": "Sociol Persp on Trauma, Atrocity, & Responsibility",
+            "crse_id": "041494",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-02-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4750",
+            "descr": "Racism",
+            "crse_id": "044029",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4780",
+            "descr": "The Politics of Data",
+            "crse_id": "046545",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4850",
+            "descr": "Media, Culture and Society",
+            "crse_id": "035513",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4870",
+            "descr": "Immigration",
+            "crse_id": "035515",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4970",
+            "descr": "Special Studies in Sociology",
+            "crse_id": "035522",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4980",
+            "descr": "Distinguished Majors Thesis Research",
+            "crse_id": "035523",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4981",
+            "descr": "Distinguished Majors Thesis Writing",
+            "crse_id": "040731",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5020",
+            "descr": "Introduction to Statistics",
+            "crse_id": "043304",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5030",
+            "descr": "Classical Sociological Theory",
+            "crse_id": "035526",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5056",
+            "descr": "Sociology of Culture",
+            "crse_id": "035563",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5057",
+            "descr": "Sociology of Family",
+            "crse_id": "038486",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5059",
+            "descr": "Sociology of Science",
+            "crse_id": "035565",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5060",
+            "descr": "Contemporary Sociological Theory",
+            "crse_id": "035529",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5080",
+            "descr": "Comparative Historical Sociology",
+            "crse_id": "035531",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5100",
+            "descr": "Research Design and Methods",
+            "crse_id": "035533",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5120",
+            "descr": "Intermediate Statistics",
+            "crse_id": "035535",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5140",
+            "descr": "Qualitative Methods",
+            "crse_id": "035536",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5200",
+            "descr": "Teaching Sociology Workshop",
+            "crse_id": "046950",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-12-16",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5320",
+            "descr": "Sociology of Gender",
+            "crse_id": "041837",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-09-16",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5420",
+            "descr": "Social Stratification",
+            "crse_id": "035554",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in Sociology",
+            "crse_id": "039372",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5610",
+            "descr": "Memory Studies",
+            "crse_id": "046255",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-02-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5900",
+            "descr": "Economic Sociology",
+            "crse_id": "041812",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7470",
+            "descr": "Sociology of Development",
+            "crse_id": "044938",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-11-02",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7559",
+            "descr": "New Course in Sociology",
+            "crse_id": "039375",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-09-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7980",
+            "descr": "Graduate Research Workshop",
+            "crse_id": "041901",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8030",
+            "descr": "Sociological Issues",
+            "crse_id": "035621",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8031",
+            "descr": "Sociology ProSeminar",
+            "crse_id": "043740",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-03-31",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8040",
+            "descr": "Sociological Issues",
+            "crse_id": "035622",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8051",
+            "descr": "Sociology of Work",
+            "crse_id": "037664",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8052",
+            "descr": "Sociology of Religion",
+            "crse_id": "035648",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8054",
+            "descr": "Political Sociology",
+            "crse_id": "035650",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8410",
+            "descr": "Race & Ethnicity",
+            "crse_id": "035640",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8470",
+            "descr": "Sociology of Knowledge",
+            "crse_id": "035644",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8542",
+            "descr": "Selected Topics in Sociology",
+            "crse_id": "035641",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8559",
+            "descr": "New Course in Sociology",
+            "crse_id": "043213",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8562",
+            "descr": "Selected Topics in Sociology",
+            "crse_id": "037665",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-02-24",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8710",
+            "descr": "Sociology of Organizations",
+            "crse_id": "035658",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8870",
+            "descr": "Immigration",
+            "crse_id": "043124",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-03-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8998",
+            "descr": "Non-Topical Research, Preparation for Research",
+            "crse_id": "035665",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8999",
+            "descr": "Non-Topical Research",
+            "crse_id": "035666",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9010",
+            "descr": "Directed Reading",
+            "crse_id": "035667",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9510",
+            "descr": "Advanced Topics in Culture",
+            "crse_id": "045433",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9520",
+            "descr": "Advanced Topics in Social Inequality",
+            "crse_id": "045432",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9530",
+            "descr": "Advanced Topics in Race, Ethnicity and Migration",
+            "crse_id": "045436",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9540",
+            "descr": "Advanced Topics in Economic Sociology and Organizations",
+            "crse_id": "045435",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9550",
+            "descr": "Advanced Topics in Development and Globalization",
+            "crse_id": "045434",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9560",
+            "descr": "Advanced Topics in Political and Comparative-Historical Sociology",
+            "crse_id": "045817",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9570",
+            "descr": "Advanced Topics in Gender and Sexuality",
+            "crse_id": "046233",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9580",
+            "descr": "Advanced Topics in Family",
+            "crse_id": "046234",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9998",
+            "descr": "Non-Topical Research, Preparation for Doctoral Research",
+            "crse_id": "035671",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9999",
+            "descr": "Non-Topical Research",
+            "crse_id": "035672",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

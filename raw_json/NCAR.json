@@ -1,0 +1,20 @@
+{
+    "courses": [
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 117",
+            "descr": "Virginia Natural Resources Leadership Institute",
+            "crse_id": "042269",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

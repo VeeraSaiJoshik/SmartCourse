@@ -1,0 +1,84 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2559",
+            "descr": "New Course in Comparative Literature",
+            "crse_id": "039069",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in Comparative Literature",
+            "crse_id": "039070",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3590",
+            "descr": "Topics in Comparative Literature",
+            "crse_id": "039674",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-11-11",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in Comparative Literature",
+            "crse_id": "039071",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-11-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8559",
+            "descr": "New Course in Comparative Literature",
+            "crse_id": "039072",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-04-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

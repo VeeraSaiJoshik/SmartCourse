@@ -1,0 +1,516 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1010",
+            "descr": "Engineering Foundations 1",
+            "crse_id": "046987",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1020",
+            "descr": "Engineering Foundations 2",
+            "crse_id": "046986",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1410",
+            "descr": "Synthesis Design I",
+            "crse_id": "012396",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1420",
+            "descr": "Synthesis Design II",
+            "crse_id": "012397",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1501",
+            "descr": "Special Topics",
+            "crse_id": "042729",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1520",
+            "descr": "Explorations in Engineering",
+            "crse_id": "012250",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1559",
+            "descr": "Special Topics in Engineering",
+            "crse_id": "040153",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1595",
+            "descr": "Explorations--First-Year Engineering Seminar",
+            "crse_id": "041797",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1624",
+            "descr": "Introduction to Engineering",
+            "crse_id": "045087",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2500",
+            "descr": "Introduction to Nanoscience and Technology",
+            "crse_id": "012268",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2595",
+            "descr": "Special Topics in Engineering",
+            "crse_id": "038375",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2599",
+            "descr": "Special Topics in Engineering",
+            "crse_id": "048450",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2993",
+            "descr": "Independent Study",
+            "crse_id": "044033",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2995",
+            "descr": "Research for Credit",
+            "crse_id": "047473",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3030",
+            "descr": "Scientific Graphics for Undergraduate Researchers",
+            "crse_id": "048411",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3040",
+            "descr": "Experimental Design for Undergraduate Researchers",
+            "crse_id": "048413",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3501",
+            "descr": "Special Topics in Engineering",
+            "crse_id": "043158",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3502",
+            "descr": "Special Topics in Engineering",
+            "crse_id": "043515",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3580",
+            "descr": "Rodman Scholars Seminar",
+            "crse_id": "040302",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4020",
+            "descr": "Multidisciplinary Design and Development II",
+            "crse_id": "012290",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4030",
+            "descr": "Technical Writing and Publication for Undergraduate Researchers",
+            "crse_id": "048415",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4595",
+            "descr": "Special Topics in Engineering",
+            "crse_id": "012295",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4599",
+            "descr": "Special Topics in Engineering",
+            "crse_id": "012299",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4880",
+            "descr": "Business and Technical Leadership in Engineering",
+            "crse_id": "012292",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5555",
+            "descr": "Special Topics in Engineering Education",
+            "crse_id": "039792",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6501",
+            "descr": "Special Topics in Graduate Engineering",
+            "crse_id": "047122",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-09-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6555",
+            "descr": "Advanced Topics in Engineering Education",
+            "crse_id": "040108",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6559",
+            "descr": "Special Topics in Cyber-Physical Systems",
+            "crse_id": "045610",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6780",
+            "descr": "Cyber-Physical Systems Technology and Ethics",
+            "crse_id": "046997",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6890",
+            "descr": "Industrial Applications",
+            "crse_id": "040412",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8000",
+            "descr": "Graduate Engineering Internship and Practical Training",
+            "crse_id": "048196",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9997",
+            "descr": "Graduate Teaching Instruction",
+            "crse_id": "044355",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

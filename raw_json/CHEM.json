@@ -1,0 +1,2148 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1001T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047581",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1002T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047582",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1003T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047583",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1004T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047584",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1005T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047585",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1006T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047586",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1007T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047587",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1330",
+            "descr": "Chemistry, Cooking, & Culture: An Exploration of Food",
+            "crse_id": "047965",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1400",
+            "descr": "Foundations of Chemical Principles",
+            "crse_id": "042562",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-12-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1410",
+            "descr": "Introductory College Chemistry I",
+            "crse_id": "005649",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1411",
+            "descr": "Introductory College Chemistry I Laboratory",
+            "crse_id": "005986",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1420",
+            "descr": "Introductory College Chemistry II",
+            "crse_id": "005650",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1421",
+            "descr": "Introductory College Chemistry II Laboratory",
+            "crse_id": "005994",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1500",
+            "descr": "Chemistry for Health Sciences",
+            "crse_id": "043753",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-04-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1559",
+            "descr": "New Course in Chemistry",
+            "crse_id": "038592",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-12-13",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1810",
+            "descr": "Principles of Chemical Structure (Accelerated)",
+            "crse_id": "005666",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1811",
+            "descr": "Principles of Chemical Structure Laboratory (Accelerated)",
+            "crse_id": "006007",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1820",
+            "descr": "Principles of Organic Chemistry (Accelerated)",
+            "crse_id": "005667",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1821",
+            "descr": "Principles of Organic Chemistry Laboratory (Accelerated)",
+            "crse_id": "006008",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2120",
+            "descr": "The Chemist's Compass: Professional Ethics are Personal",
+            "crse_id": "047909",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-11-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2311",
+            "descr": "Organic Chem Lab I for Non-Chemistry Majors/Minors",
+            "crse_id": "043154",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2321",
+            "descr": "Organic Chem Lab II for Non-Chemistry Majors/Minors",
+            "crse_id": "043155",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2410",
+            "descr": "Organic Chemistry I",
+            "crse_id": "005698",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2411",
+            "descr": "Organic Chemistry I Laboratory",
+            "crse_id": "006015",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2420",
+            "descr": "Organic Chemistry II",
+            "crse_id": "005699",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2421",
+            "descr": "Organic Chemistry II Laboratory",
+            "crse_id": "006018",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2559",
+            "descr": "New Course in Chemistry",
+            "crse_id": "038593",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-09",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2810",
+            "descr": "Principles of Organic & Bioorganic Chemistry",
+            "crse_id": "005711",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2811",
+            "descr": "Principles of Organic and Bioorganic Chemistry Laboratory (Accelerated)",
+            "crse_id": "006024",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2820",
+            "descr": "Principles of Chemical Thermodynamics and Kinetics (Accelerated)",
+            "crse_id": "005712",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-07-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3110",
+            "descr": "Mechanisms of Memory\n\n** available as of 08/01/2026",
+            "crse_id": "048573",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3121",
+            "descr": "Advanced Synthetic Techniques Laboratory",
+            "crse_id": "046175",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3130",
+            "descr": "Mechanisms of Memory",
+            "crse_id": "048164",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3410",
+            "descr": "Physical Chemistry - Quantum Theory",
+            "crse_id": "005731",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3420",
+            "descr": "Physical Chemistry - Thermodynamics",
+            "crse_id": "005732",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-10-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in Chemistry",
+            "crse_id": "038594",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3610",
+            "descr": "Physical Chemistry for Engineers",
+            "crse_id": "005734",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3721",
+            "descr": "Analytical Chemistry Laboratory",
+            "crse_id": "005686",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3811",
+            "descr": "Physical Chemistry I Laboratory",
+            "crse_id": "005740",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3821",
+            "descr": "Physical Chemistry Laboratory II",
+            "crse_id": "005741",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3941",
+            "descr": "Chemistry Undergrad Research Experience\n\n** available as of 08/01/2026",
+            "crse_id": "048628",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3951",
+            "descr": "Undergraduate Research I",
+            "crse_id": "005749",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-07-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3961",
+            "descr": "Undergraduate Research II",
+            "crse_id": "005750",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-07-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4090",
+            "descr": "Analytical Chemistry",
+            "crse_id": "005783",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4320",
+            "descr": "Inorganic Chemistry",
+            "crse_id": "005754",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4410",
+            "descr": "Biological Chemistry I",
+            "crse_id": "005755",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4411",
+            "descr": "Biological Chemistry Laboratory I",
+            "crse_id": "005757",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4420",
+            "descr": "Biological Chemistry II",
+            "crse_id": "005756",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4421",
+            "descr": "Biological Chemistry Laboratory II",
+            "crse_id": "005758",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4430",
+            "descr": "From Lab Bench to Your Medicine Cabinet",
+            "crse_id": "041495",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-10-13",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4431",
+            "descr": "Chemical Biology Laboratory",
+            "crse_id": "046258",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4440",
+            "descr": "Biochemistry for Pre-Health",
+            "crse_id": "046085",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4460",
+            "descr": "Enzyme Reaction Mechanisms in Human Health and Disease",
+            "crse_id": "046850",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in Chemistry",
+            "crse_id": "038595",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-12-02",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4951",
+            "descr": "Undergraduate Research III",
+            "crse_id": "005764",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-07-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4961",
+            "descr": "Undergraduate Research IV",
+            "crse_id": "005765",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-07-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4971",
+            "descr": "Distinguished Majors Thesis Research",
+            "crse_id": "044527",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5110",
+            "descr": "Organic Chemistry III: Structure, Reactivity, and Mechanism",
+            "crse_id": "005768",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5120",
+            "descr": "Organic Chemistry IV: Synthesis",
+            "crse_id": "039276",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5130",
+            "descr": "Heterocyclic Chemistry",
+            "crse_id": "047297",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5140",
+            "descr": "Introduction to Photochemistry and Photoredox Catalysis",
+            "crse_id": "048233",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5180",
+            "descr": "Instrumental Theory and Techniques in Organic Chemistry",
+            "crse_id": "039277",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5210",
+            "descr": "Advanced Physical Chemistry I: Quantum Mechanics",
+            "crse_id": "005773",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5220",
+            "descr": "Advanced Physical Chemistry II: Statistical Mechanics",
+            "crse_id": "005774",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5224",
+            "descr": "Reaction Kinetics and Dynamics",
+            "crse_id": "005799",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-01-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5230",
+            "descr": "Soft Matter Theory",
+            "crse_id": "039278",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5240",
+            "descr": "Principles of Magnetic Resonance",
+            "crse_id": "047501",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5250",
+            "descr": "Molecular Spectroscopy",
+            "crse_id": "005812",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5260",
+            "descr": "Introduction to Astrochemistry",
+            "crse_id": "042627",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5310",
+            "descr": "Advanced Inorganic Chemistry I: Reaction Mechanisms",
+            "crse_id": "005780",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5320",
+            "descr": "Advanced Inorganic Chemistry II: Organometallics and Synthesis",
+            "crse_id": "005781",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5330",
+            "descr": "Structural Inorganic Chemistry: Characterization and Spectroscopy",
+            "crse_id": "037405",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5340",
+            "descr": "Nanomaterials: Synthesis, Properties, and Applications",
+            "crse_id": "044283",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5350",
+            "descr": "Main Group Inorganic Chemistry",
+            "crse_id": "044920",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-10-11",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5370",
+            "descr": "Fundamentals & Applications of Electrochemistry",
+            "crse_id": "046800",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5380",
+            "descr": "Determination of Molecular Structure by Diffraction Methods",
+            "crse_id": "005815",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5390",
+            "descr": "Physical Characterization of Inorganic Nanomaterials",
+            "crse_id": "047141",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-09-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5410",
+            "descr": "Advanced Biological Chemistry I: Molecular Assembly and Information Flow",
+            "crse_id": "005801",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5420",
+            "descr": "Advanced Biological Chemistry II: Macromolecular Structure and Function",
+            "crse_id": "005802",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5430",
+            "descr": "Nanoscale Imaging of Complex Systems in Chemistry and Biology",
+            "crse_id": "038339",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-24",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5440",
+            "descr": "Methods at the Interface of Chemistry and Biology",
+            "crse_id": "045884",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5450",
+            "descr": "From Lab Bench to Your Medicine Cabinet",
+            "crse_id": "005817",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5460",
+            "descr": "Chemical Biology",
+            "crse_id": "047202",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-10-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5540",
+            "descr": "Special Topics in Biological Chemistry (Drug Discovery)",
+            "crse_id": "045693",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-12-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in Chemistry",
+            "crse_id": "038596",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5610",
+            "descr": "Evidence-Based Teaching Methods for the Postsecondary Science Classroom",
+            "crse_id": "045874",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5710",
+            "descr": "Advanced Analytical Chemistry",
+            "crse_id": "039279",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5720",
+            "descr": "Methods in Bioanalytical Chemistry",
+            "crse_id": "005806",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-12-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5740",
+            "descr": "Analytical Chemistry: Separations",
+            "crse_id": "042349",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-07-13",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5760",
+            "descr": "Bioanalytical Microsystems",
+            "crse_id": "045827",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5770",
+            "descr": "Mass Spectrometry",
+            "crse_id": "047477",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7010",
+            "descr": "Research Seminar I: Introduction to Research",
+            "crse_id": "005792",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-01-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7011",
+            "descr": "Teaching Science in Higher Education",
+            "crse_id": "044294",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7020",
+            "descr": "Research Seminar II: Research, Innovation, Entrepreneurship, and Ethics",
+            "crse_id": "005793",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7030",
+            "descr": "Research Seminar III: Preparation for Ph.D. Candidacy Exam",
+            "crse_id": "005794",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7031",
+            "descr": "The Art of Scientific Writing",
+            "crse_id": "044323",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-29",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7559",
+            "descr": "New Course in Chemistry",
+            "crse_id": "038597",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8999",
+            "descr": "Masters Research",
+            "crse_id": "005824",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-08-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9130",
+            "descr": "Research in Synthetic Organic Chemistry",
+            "crse_id": "005836",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9140",
+            "descr": "Research in Synthetic and Medicinal Chemistry",
+            "crse_id": "047239",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-12-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9210",
+            "descr": "Research in High Resolution Molecular Spectroscopy",
+            "crse_id": "005841",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9220",
+            "descr": "Research in Computational Chemistry",
+            "crse_id": "005842",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9230",
+            "descr": "Research in Statistical Mechanics of Condensed Phases",
+            "crse_id": "005843",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9240",
+            "descr": "Research in Molecular Spectroscopy and Dynamics",
+            "crse_id": "005844",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9250",
+            "descr": "Research in Theoretical Astrochemistry",
+            "crse_id": "005845",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9260",
+            "descr": "Research in Chemistry in Interstellar and Star-Forming Regions",
+            "crse_id": "005846",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9270",
+            "descr": "Research in Physical Chemistry of Surfaces",
+            "crse_id": "005847",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9280",
+            "descr": "Research in Astrochemistry During Planet Formation",
+            "crse_id": "005848",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9310",
+            "descr": "Research in Inorganic and Organometallic Reactions",
+            "crse_id": "005871",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9320",
+            "descr": "Research in Synthetic and Mechanistic Organometallic Chemistry",
+            "crse_id": "005872",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9330",
+            "descr": "Research in Redox-Driven Inorganic Mechanisms",
+            "crse_id": "005875",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-24",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9340",
+            "descr": "Research in Synthesis and Functionalization of Nanostructured Materials",
+            "crse_id": "005876",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9350",
+            "descr": "Research in Materials Chemistry",
+            "crse_id": "005879",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9360",
+            "descr": "Research in Medicinal Chemistry",
+            "crse_id": "005880",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9370",
+            "descr": "Research in Main-Group and Organometallic Synthesis",
+            "crse_id": "005835",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-02",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9380",
+            "descr": "Design of Catalytic Sites & Beyond for Sustainable Fuel & Chem Production",
+            "crse_id": "046798",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9390",
+            "descr": "Research in Nanomaterials Synthesis and Catalysis",
+            "crse_id": "047130",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-07-31",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9410",
+            "descr": "Research in Membrane Biochemistry",
+            "crse_id": "005861",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9420",
+            "descr": "Research in Chemical and Structural Biology",
+            "crse_id": "005862",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9430",
+            "descr": "Research in Chemical Biology",
+            "crse_id": "043259",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-06-16",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9440",
+            "descr": "Research in Chemical Biology and Cell Signaling",
+            "crse_id": "043373",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9450",
+            "descr": "Research in Spectroscopy and Biophysics of Membrane Proteins",
+            "crse_id": "005865",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9460",
+            "descr": "Research in Chemical Microbiology & Immunotherapy",
+            "crse_id": "005866",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9470",
+            "descr": "Research in Molecular Imaging and Interrogation of Biological Systems",
+            "crse_id": "044694",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9559",
+            "descr": "New course in chemistry",
+            "crse_id": "038599",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9710",
+            "descr": "Research in Mass Spectrometry",
+            "crse_id": "005891",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9720",
+            "descr": "Research in Microfluidic and Chemical Analysis of Biological Systems",
+            "crse_id": "037406",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9730",
+            "descr": "Research in Bioanalytical Studies",
+            "crse_id": "005892",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9740",
+            "descr": "Research in Single-Molecule Imaging",
+            "crse_id": "005893",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9750",
+            "descr": "Research in Analytical Chemistry of Biological Systems",
+            "crse_id": "005894",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9760",
+            "descr": "Research in Bioanalytical Microsystems",
+            "crse_id": "045649",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-06-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9810",
+            "descr": "Research in Chemical Education",
+            "crse_id": "005900",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9993",
+            "descr": "Doctoral Research",
+            "crse_id": "047320",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9999",
+            "descr": "Doctoral Research",
+            "crse_id": "005907",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-07-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

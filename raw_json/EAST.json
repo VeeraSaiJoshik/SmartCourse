@@ -1,0 +1,356 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1010",
+            "descr": "East Asian Canons and Cultures",
+            "crse_id": "007647",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1200",
+            "descr": "East Asian Calligraphy",
+            "crse_id": "046736",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-04-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1559",
+            "descr": "New Course in East Asian Studies",
+            "crse_id": "038643",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2559",
+            "descr": "New Course in East Asian Studies",
+            "crse_id": "046633",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-02-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in East Asian Studies",
+            "crse_id": "038644",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-09-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in East Asian Studies",
+            "crse_id": "043954",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-10-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4991",
+            "descr": "East Asian Studies Capstone",
+            "crse_id": "007653",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-10-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4993",
+            "descr": "Independent Study",
+            "crse_id": "000433",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4998",
+            "descr": "Distinguished Majors Senior Thesis I",
+            "crse_id": "007643",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4999",
+            "descr": "Distinguished Majors Senior Thesis",
+            "crse_id": "041973",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5110",
+            "descr": "Hollywood Goes to Asia: Transnational Asian Media",
+            "crse_id": "045333",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5111",
+            "descr": "China to 1000",
+            "crse_id": "045104",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-03-06",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5162",
+            "descr": "Historical China and the World",
+            "crse_id": "045062",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-02-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5180",
+            "descr": "Asian American Studies",
+            "crse_id": "046602",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-26",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5304",
+            "descr": "Media in China: Technology, Policy, and Commerce",
+            "crse_id": "046636",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-12",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5321",
+            "descr": "China and the Cold War",
+            "crse_id": "045064",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5323",
+            "descr": "China and the United States",
+            "crse_id": "045063",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-02-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in East Asian Studies",
+            "crse_id": "043358",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5861",
+            "descr": "Chinese Art",
+            "crse_id": "045007",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-09",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5863",
+            "descr": "East Asian Art, Landscape, and Ecology",
+            "crse_id": "045507",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-03-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8998",
+            "descr": "Non-Topical Research: Preparation for Research",
+            "crse_id": "041527",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8999",
+            "descr": "Non-Topical Research",
+            "crse_id": "041528",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

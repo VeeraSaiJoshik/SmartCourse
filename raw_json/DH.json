@@ -1,0 +1,68 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7008",
+            "descr": "Data Design & Method for Digital Humanists: Practicum for Certificate",
+            "crse_id": "047893",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-11-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8000",
+            "descr": "Practicum of the Graduate Certificate in Digital Humanities",
+            "crse_id": "045430",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-12-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8991",
+            "descr": "DH Certificate Core Course: Introduction to Digital Humanities",
+            "crse_id": "045779",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-10-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8993",
+            "descr": "Digital Humanities Independent Study",
+            "crse_id": "045949",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

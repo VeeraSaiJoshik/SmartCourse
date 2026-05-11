@@ -1,0 +1,116 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6190",
+            "descr": "Computer Engineering Perspectives",
+            "crse_id": "044761",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6890",
+            "descr": "Industrial Applications",
+            "crse_id": "044134",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-01-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7993",
+            "descr": "Independent Study",
+            "crse_id": "041754",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7995",
+            "descr": "Supervised Project Research",
+            "crse_id": "041755",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-11-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8000T",
+            "descr": "Non-UVa Transfer/Test Credit Approved",
+            "crse_id": "042476",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9897",
+            "descr": "Graduate Teaching Instruction",
+            "crse_id": "041752",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9999",
+            "descr": "Non-Topical Research, Doctoral Dissertation",
+            "crse_id": "041753",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1076 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1210",
+            "descr": "Hebrew Bible/Old Testament",
+            "crse_id": "033952",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1220",
+            "descr": "New Testament and Early Christianity",
+            "crse_id": "033953",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1559",
+            "descr": "New Course in Christianity",
+            "crse_id": "040359",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2000",
+            "descr": "The Bible and Its Interpreters",
+            "crse_id": "033955",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2050",
+            "descr": "The Rise of Christianity",
+            "crse_id": "033956",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2215",
+            "descr": "Mormonism and American Culture",
+            "crse_id": "043081",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-02-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2245",
+            "descr": "Global Christianity",
+            "crse_id": "040767",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2360",
+            "descr": "Elements of Christian Thought",
+            "crse_id": "033965",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2401",
+            "descr": "History of American Catholicism",
+            "crse_id": "033966",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2559",
+            "descr": "New Course in Christianity",
+            "crse_id": "040360",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2740",
+            "descr": "Christian-Muslim Encounters",
+            "crse_id": "048469",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2770",
+            "descr": "The Black Church",
+            "crse_id": "046583",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2850",
+            "descr": "The Kingdom of God in America",
+            "crse_id": "044068",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-12-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3006",
+            "descr": "Augustine's City of God",
+            "crse_id": "039557",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3030",
+            "descr": "Jesus and the Gospels",
+            "crse_id": "033973",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3040",
+            "descr": "Paul: Letters and Theology",
+            "crse_id": "033974",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3043",
+            "descr": "Themes in Eastern Orthodoxy: An Introduction",
+            "crse_id": "042053",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3077",
+            "descr": "Christian Theologies of Liberation",
+            "crse_id": "041854",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3095",
+            "descr": "The Bible in Fiction and Film",
+            "crse_id": "046081",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-09-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3115",
+            "descr": "Evangelicalism",
+            "crse_id": "045350",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3155",
+            "descr": "Christianity and Ecology",
+            "crse_id": "045568",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-04-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3181",
+            "descr": "Medieval Christianity",
+            "crse_id": "033988",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3215",
+            "descr": "American Religious Innovation",
+            "crse_id": "042877",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-09-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3222",
+            "descr": "From Jefferson to King",
+            "crse_id": "041421",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3240",
+            "descr": "Medieval Mysticism",
+            "crse_id": "033987",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3245",
+            "descr": "Religion, Law, and Culture",
+            "crse_id": "043973",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3280",
+            "descr": "Eastern Christianity",
+            "crse_id": "033991",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3292",
+            "descr": "The Book of Job & Its Interpretation\n\n** available as of 08/01/2026",
+            "crse_id": "043191",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3447",
+            "descr": "History of Christian Ethics",
+            "crse_id": "039950",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3465",
+            "descr": "American Religion, Social Reform, and Democracy",
+            "crse_id": "045705",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in Christianity",
+            "crse_id": "039578",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-09-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3603",
+            "descr": "Anxiety: Religious and Theological Perspectives",
+            "crse_id": "048171",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3620",
+            "descr": "Modern Theology",
+            "crse_id": "042698",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-04-03",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3625",
+            "descr": "Christ",
+            "crse_id": "044402",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-09-23",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3675",
+            "descr": "Women in Ancient and Medieval Christianity",
+            "crse_id": "043617",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-12-02",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3685",
+            "descr": "Christianity, Gender, and Sexuality",
+            "crse_id": "042862",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-09-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3790",
+            "descr": "Augustine of Hippo",
+            "crse_id": "034017",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3890",
+            "descr": "Christianity in Africa",
+            "crse_id": "034023",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4085",
+            "descr": "Missions in Contemp Africa",
+            "crse_id": "043994",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4530",
+            "descr": "Advanced Topics in Christianity",
+            "crse_id": "043666",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in Christianity",
+            "crse_id": "039579",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-07-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5009",
+            "descr": "Theology, Resistance, Reconciliation: Bonhoeffer, Niebuhr, MLK, Soelle",
+            "crse_id": "039558",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5080",
+            "descr": "World Christianity",
+            "crse_id": "047256",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5090",
+            "descr": "African-Americans and the Bible",
+            "crse_id": "041497",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-02-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5360",
+            "descr": "Elements of Christian Thought",
+            "crse_id": "047246",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5551",
+            "descr": "Seminar in Early Christian Thought",
+            "crse_id": "034066",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in Christianity",
+            "crse_id": "039580",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5603",
+            "descr": "Anxiety: Religious and Theological Perspectives",
+            "crse_id": "048138",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5665",
+            "descr": "Freedom: Theological & Philosophical Perspectives",
+            "crse_id": "044354",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-09-02",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5730",
+            "descr": "Theological Interpretations of Culture",
+            "crse_id": "034278",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5830",
+            "descr": "Love and Justice in Christian Ethics",
+            "crse_id": "034082",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5840",
+            "descr": "Christian Nationalism",
+            "crse_id": "047095",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5980",
+            "descr": "The Theology of Karl Barth",
+            "crse_id": "042630",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7515",
+            "descr": "Themes and Topics in Christian Thought",
+            "crse_id": "044081",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7559",
+            "descr": "New Course Christianity",
+            "crse_id": "040317",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-10-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8410",
+            "descr": "Seminar on American Religious Thought I: Edwards to Emerson",
+            "crse_id": "037644",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8420",
+            "descr": "Seminar on American Religious Thought II: Liberalism Through Neo-Orthodoxy",
+            "crse_id": "037645",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8559",
+            "descr": "New Course in Christianity",
+            "crse_id": "040319",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8590",
+            "descr": "Topics in New Testament Studies",
+            "crse_id": "034118",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8702",
+            "descr": "Tutorial in Translating Greek",
+            "crse_id": "046762",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-06-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8712",
+            "descr": "Tutorial in Christian Ethics",
+            "crse_id": "044982",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-12-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8713",
+            "descr": "Tutorial in American Catholic History",
+            "crse_id": "048416",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8757",
+            "descr": "Tutorial in the History of Idea of Peace",
+            "crse_id": "046819",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8758",
+            "descr": "Post-Vatican II Roman Catholic Theology",
+            "crse_id": "046955",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8760",
+            "descr": "Tutorial in the Doctrine of God",
+            "crse_id": "047257",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-17",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8761",
+            "descr": "Christian Theologies of Liberation",
+            "crse_id": "047432",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8763",
+            "descr": "Tutorial on Icons",
+            "crse_id": "048289",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

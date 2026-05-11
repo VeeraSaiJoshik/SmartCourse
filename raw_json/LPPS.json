@@ -1,0 +1,1316 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3040",
+            "descr": "US National Security Policy",
+            "crse_id": "046149",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-10-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3045",
+            "descr": "Leadership in US Diplomacy\n\n** available as of 08/01/2026",
+            "crse_id": "048664",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3050",
+            "descr": "Introduction to Social Entrepreneurship",
+            "crse_id": "042310",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-02-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3085",
+            "descr": "AI Policy\n\n** available as of 08/01/2026",
+            "crse_id": "048557",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3095",
+            "descr": "Human Security\n\n** available as of 08/01/2026",
+            "crse_id": "046150",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3150",
+            "descr": "For a Good Cause: Practical Nonprofit Fundraising",
+            "crse_id": "045946",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-04-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3160",
+            "descr": "Project 1st Gen+ @UVA",
+            "crse_id": "045896",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3220",
+            "descr": "Big Tech, Society, and Public Policy",
+            "crse_id": "047451",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-09-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3240",
+            "descr": "Terrorism and Counterterrorism",
+            "crse_id": "041550",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3280",
+            "descr": "Lessons in Leadership: JFK and the Most Personal Office",
+            "crse_id": "045379",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-10-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3290",
+            "descr": "Social Innovation in Emerging Markets: India and South East Asia",
+            "crse_id": "043930",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3295",
+            "descr": "Global Humanitarian Crises Response",
+            "crse_id": "044451",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3310",
+            "descr": "Police-Community Relations: Problems and Prospects",
+            "crse_id": "045492",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-03-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3330",
+            "descr": "Education and Conflict",
+            "crse_id": "046707",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-03-16",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3340",
+            "descr": "Innovating for Defense",
+            "crse_id": "045490",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3350",
+            "descr": "Constitutional Law: Rights, Liberty, & Justice",
+            "crse_id": "047450",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-09-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3365",
+            "descr": "Effectual Entrepreneurship",
+            "crse_id": "047470",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3370",
+            "descr": "Trauma and the US Public School System",
+            "crse_id": "045514",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3380",
+            "descr": "Poverty, Learning, and Education Policy",
+            "crse_id": "045747",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-10-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3390",
+            "descr": "Special Education Policy and Practice",
+            "crse_id": "046874",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-30",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3410",
+            "descr": "Innovation and Social Impact",
+            "crse_id": "043931",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3420",
+            "descr": "International Law and Policy",
+            "crse_id": "044534",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-09",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3440",
+            "descr": "Intro to Mngmt Consulting & Strategic Decision Making",
+            "crse_id": "046561",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-09-28",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3460",
+            "descr": "Poverty & Policy",
+            "crse_id": "045188",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3470",
+            "descr": "American Healthcare Syst: Challenges & Opportunities",
+            "crse_id": "045347",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-09-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3475",
+            "descr": "Trade Offs in Healthcare Policy\n\n** available as of 08/01/2026",
+            "crse_id": "048548",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3490",
+            "descr": "War and Society",
+            "crse_id": "047471",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in Public Policy and Leadership",
+            "crse_id": "045808",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3660",
+            "descr": "Humanitarian Diplomacy",
+            "crse_id": "047459",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3724",
+            "descr": "Just Policy: Justice, Goodness, & Public Policy",
+            "crse_id": "047472",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4220",
+            "descr": "Comparative Budgeting & Economic Policy",
+            "crse_id": "045111",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-03-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4230",
+            "descr": "US Mental Health Policy",
+            "crse_id": "046185",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4260",
+            "descr": "Politics of Development",
+            "crse_id": "046571",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4270",
+            "descr": "Federal Budgeting and Economic Policy",
+            "crse_id": "048391",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4320",
+            "descr": "Elections and Policy",
+            "crse_id": "046709",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4330",
+            "descr": "Confronting US Climate Policy",
+            "crse_id": "047495",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4550",
+            "descr": "Social Entrepreneurship: Global Field Experience",
+            "crse_id": "043937",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4569",
+            "descr": "Sustainable Practices Denmark",
+            "crse_id": "043926",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4620",
+            "descr": "Technology Policy I: Industry Analysis, Strategy, & Finance",
+            "crse_id": "048442",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4625",
+            "descr": "Technology Policy II: Semiconductors, AI and Quantum\n\n** available as of 08/01/2026",
+            "crse_id": "048526",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4730",
+            "descr": "Impact Investing",
+            "crse_id": "042311",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4735",
+            "descr": "Experiential Social Entrepreneurship",
+            "crse_id": "042312",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5045",
+            "descr": "Humanitarian Diplomacy\n\n** available as of 08/01/2026",
+            "crse_id": "048667",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5230",
+            "descr": "US Mental Health Policy",
+            "crse_id": "047238",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-12-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5250",
+            "descr": "Strategic Decision-Making",
+            "crse_id": "048242",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5260",
+            "descr": "Designing Environmental Policy\n\n** available as of 08/01/2026",
+            "crse_id": "048513",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5330",
+            "descr": "Education and Conflict",
+            "crse_id": "046708",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-03-16",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5335",
+            "descr": "Wicked Problem of Gun Violence",
+            "crse_id": "047301",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5360",
+            "descr": "Imagining Equitable Policy",
+            "crse_id": "046352",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-04-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5440",
+            "descr": "Intro to Management Consulting and Strategic Decision Making",
+            "crse_id": "046608",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-11-16",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5550",
+            "descr": "Global Field Experience",
+            "crse_id": "043938",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-13",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5555",
+            "descr": "Advanced Public Policy & Leadership Seminar",
+            "crse_id": "047210",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-11-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in Public Policy and Substance",
+            "crse_id": "046934",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5590",
+            "descr": "Research in Leadership and Public Policy",
+            "crse_id": "048273",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5670",
+            "descr": "Global Climate Change: Rising to the Challenge",
+            "crse_id": "047313",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-03-11",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5671",
+            "descr": "Prisons, Policy, and Society",
+            "crse_id": "047457",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5720",
+            "descr": "Public Interest Data: Ethics and Practice",
+            "crse_id": "046877",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-30",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6080",
+            "descr": "Education Policy",
+            "crse_id": "043470",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6320",
+            "descr": "Elections & Policy in the Era of Democratic Backsliding",
+            "crse_id": "046724",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-04-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6330",
+            "descr": "Confronting US Climate Policy",
+            "crse_id": "047496",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6365",
+            "descr": "Effectual Entrepreneurship",
+            "crse_id": "047497",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6710",
+            "descr": "Congress: Leadership Strategies\n\n** available as of 08/01/2026",
+            "crse_id": "041276",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6710",
+            "descr": "Congress 101: Leadership Strategies",
+            "crse_id": "041276",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-02-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6724",
+            "descr": "Just Policy: Justice, Goodness, & Public Policy",
+            "crse_id": "047476",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6810",
+            "descr": "Virginia Politics and Policy",
+            "crse_id": "044836",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6820",
+            "descr": "Identity Politics:A Psycological & Historical POV",
+            "crse_id": "046876",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-30",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6880",
+            "descr": "Public Opinion and Public Policy",
+            "crse_id": "047333",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-03-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7050",
+            "descr": "Elements of Statecraft: Defense, Diplomacy, and Intelligence",
+            "crse_id": "042086",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7060",
+            "descr": "Redesigning US China Policy",
+            "crse_id": "046560",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-09-28",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7085",
+            "descr": "Modern Techniques in Finance",
+            "crse_id": "045114",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-03-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7184",
+            "descr": "Innovating for Defense",
+            "crse_id": "046179",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7230",
+            "descr": "US Mental Health Policy",
+            "crse_id": "045337",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7240",
+            "descr": "Impact Investing and Innovative Finance",
+            "crse_id": "047000",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-09",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7250",
+            "descr": "National Security Leadership & Policy: Afghanistan\n\n** available as of 08/01/2026",
+            "crse_id": "047296",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7250",
+            "descr": "Decision Making in Crises: Leadership and National Security Challenges",
+            "crse_id": "047296",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7260",
+            "descr": "Poverty Reduction: Designing Effective Aid Policy",
+            "crse_id": "048313",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7300",
+            "descr": "Principles of Foreign Policy Assessment",
+            "crse_id": "044844",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7310",
+            "descr": "Geopolitical Underpinnings of Foreign Policy",
+            "crse_id": "047465",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7475",
+            "descr": "Trade Offs in Healthcare Policy\n\n** available as of 08/01/2026",
+            "crse_id": "048556",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7550",
+            "descr": "Leadership Workshop",
+            "crse_id": "040253",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7620",
+            "descr": "Technology Policy I: Industry Analysis, Strategy & Finance",
+            "crse_id": "048443",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7625",
+            "descr": "Technology Policy II: Semiconductors, AI and Quantum\n\n** available as of 08/01/2026",
+            "crse_id": "048527",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

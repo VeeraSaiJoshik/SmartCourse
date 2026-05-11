@@ -1,0 +1,132 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5005",
+            "descr": "Quality Management: Ensuring Client Satisfaction",
+            "crse_id": "046983",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-02-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5015",
+            "descr": "Stakeholder Engagement and Change Management",
+            "crse_id": "046984",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-02-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5030",
+            "descr": "Introduction to Project Management",
+            "crse_id": "029786",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-04-28",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5200",
+            "descr": "Project Schedule, Cost, and Budget Control",
+            "crse_id": "029796",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5210",
+            "descr": "Project Risk Management",
+            "crse_id": "029797",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5230",
+            "descr": "Leadership and Managing the Project Team",
+            "crse_id": "029799",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5240",
+            "descr": "Introduction to Purchasing for Project Managers",
+            "crse_id": "038309",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-04-28",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5290",
+            "descr": "Agile Project Management",
+            "crse_id": "043656",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

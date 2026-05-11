@@ -1,0 +1,1092 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1001T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047534",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1002T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047535",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1003T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047536",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1004T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047537",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1005T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047538",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1006T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047539",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1007T",
+            "descr": "Non-UVA Transfer/Test Credit",
+            "crse_id": "047540",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1050",
+            "descr": "Slavery and Its Legacies",
+            "crse_id": "044616",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1060",
+            "descr": "The Aftermath of Slavery at UVA and in Virginia",
+            "crse_id": "046212",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-12-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1559",
+            "descr": "New Course in American Studies",
+            "crse_id": "038534",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-11-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2001",
+            "descr": "Introduction to American Studies",
+            "crse_id": "039700",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2130",
+            "descr": "Narratives of Girlhood",
+            "crse_id": "047283",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-12",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2321",
+            "descr": "Latinx Fiction and Film",
+            "crse_id": "044628",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-28",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2420",
+            "descr": "Cultural Landscapes of the United States",
+            "crse_id": "043495",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-10-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2421",
+            "descr": "Borderlands Food and Culture",
+            "crse_id": "048321",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2500",
+            "descr": "Major Works for American Studies",
+            "crse_id": "000454",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2559",
+            "descr": "New Course in American Studies",
+            "crse_id": "038535",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2660",
+            "descr": "Spiritual But Not Religious: Spirituality in America",
+            "crse_id": "044408",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2753",
+            "descr": "Arts and Cultures of the Slave South",
+            "crse_id": "004392",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-07-25",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3001",
+            "descr": "Theories and Methods of American Studies",
+            "crse_id": "000457",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3180",
+            "descr": "Introduction to Asian American Studies",
+            "crse_id": "039585",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3200",
+            "descr": "African American Political Thought",
+            "crse_id": "044556",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3221",
+            "descr": "Hands-On Public History: Slavery and Reconstruction",
+            "crse_id": "044018",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3222",
+            "descr": "Hands-On Public History: Slavery and Reconstruction, Part II",
+            "crse_id": "046530",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-09-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3250",
+            "descr": "Black Protest Narrative",
+            "crse_id": "041878",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3280",
+            "descr": "Introduction to Native American Studies: (Mis)Representations",
+            "crse_id": "046072",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-10-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3300",
+            "descr": "Introduction to Latinx Studies",
+            "crse_id": "000474",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3321",
+            "descr": "Race and Ethnicity in Latinx Literature",
+            "crse_id": "044624",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-28",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3323",
+            "descr": "Hemispheric Latinx Literature and Culture",
+            "crse_id": "044626",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-28",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3326",
+            "descr": "Latinx and Indigenous Environmentalisms",
+            "crse_id": "047970",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3407",
+            "descr": "Racial Borders and American Cinema",
+            "crse_id": "044619",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3422",
+            "descr": "Point of View Journalism",
+            "crse_id": "043702",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3427",
+            "descr": "Gender, Things, and Difference",
+            "crse_id": "045709",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-09-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3428",
+            "descr": "Race, Gender, Music",
+            "crse_id": "048322",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3471",
+            "descr": "American Cinema",
+            "crse_id": "046318",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-03-24",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3472",
+            "descr": "Hollywood Exile: German Filmmakers Flee Fascism",
+            "crse_id": "047975",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3481",
+            "descr": "US Popular Music",
+            "crse_id": "048323",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3491",
+            "descr": "Rural Poverty in Our Time",
+            "crse_id": "039872",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-05-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3500",
+            "descr": "Topics in American Studies",
+            "crse_id": "046286",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in American Studies",
+            "crse_id": "038536",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3610",
+            "descr": "Asian Americans & Popular Culture",
+            "crse_id": "047014",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-24",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3630",
+            "descr": "Vietnam War in Literature and Film",
+            "crse_id": "044175",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-03-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3710",
+            "descr": "Mapping Black Landscapes",
+            "crse_id": "047178",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-09-28",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3740",
+            "descr": "Cultures of Hip-Hop",
+            "crse_id": "044503",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-12-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3750",
+            "descr": "Placed and Displaced in America",
+            "crse_id": "048324",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3790",
+            "descr": "Moving On: Migration in/to the US",
+            "crse_id": "046682",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-03-02",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3880",
+            "descr": "Literature of the South",
+            "crse_id": "044579",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4060",
+            "descr": "Politics and Literature",
+            "crse_id": "047922",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-11-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4210",
+            "descr": "Refugee Aesthetics",
+            "crse_id": "047907",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-11-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4321",
+            "descr": "Caribbean Latinx: Cuba, Puerto Rico and the DR",
+            "crse_id": "044627",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-05-26",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4351",
+            "descr": "Aural Histories: Edison to Auto-Tune",
+            "crse_id": "045726",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-09-11",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4401",
+            "descr": "Literature of the Americas",
+            "crse_id": "043487",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-10-09",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4462",
+            "descr": "Harlem Stories",
+            "crse_id": "043497",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4500",
+            "descr": "Fourth-Year Seminar in American Studies",
+            "crse_id": "000461",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in American Studies",
+            "crse_id": "038537",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4601",
+            "descr": "Gender, Race, and the Prison",
+            "crse_id": "047976",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4893",
+            "descr": "Independent Study in Asian Pacific American Studies",
+            "crse_id": "000464",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-12-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4993",
+            "descr": "Independent Study",
+            "crse_id": "000465",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4998",
+            "descr": "Distinguished Majors Program Thesis Research",
+            "crse_id": "044536",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-01-26",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4999",
+            "descr": "Distinguished Majors Thesis Seminar",
+            "crse_id": "040641",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5232",
+            "descr": "Oral History Workshop: A Hands-On Approach to Researching the Past",
+            "crse_id": "046947",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5500",
+            "descr": "Graduate Topics in American Studies",
+            "crse_id": "047147",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-09-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in American Studies",
+            "crse_id": "045674",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5710",
+            "descr": "Mapping Black Landscapes",
+            "crse_id": "047146",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-09-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7559",
+            "descr": "New Courses in American Studies",
+            "crse_id": "047197",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8001",
+            "descr": "Approaches to American Studies",
+            "crse_id": "044602",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8570",
+            "descr": "Studies in American Culture",
+            "crse_id": "046564",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8993",
+            "descr": "Independent Study in American Studies",
+            "crse_id": "045470",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

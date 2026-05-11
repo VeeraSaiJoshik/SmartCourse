@@ -1,0 +1,804 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": " 116",
+            "descr": "Intensive Introductory Arabic",
+            "crse_id": "040857",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": " 126",
+            "descr": "Intensive Introductory Arabic",
+            "crse_id": "040856",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": " 216",
+            "descr": "Intensive Intermediate Arabic",
+            "crse_id": "040855",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": " 226",
+            "descr": "Intensive Intermediate Arabic",
+            "crse_id": "040854",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": " 256",
+            "descr": "Introduction to Levantine Arabic-I",
+            "crse_id": "043095",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": " 266",
+            "descr": "Introduction to Levantine Arabic-II",
+            "crse_id": "043096",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1010",
+            "descr": "Elementary Arabic",
+            "crse_id": "001279",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-06-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1016",
+            "descr": "Intensive Introductory Arabic",
+            "crse_id": "040785",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-02-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1020",
+            "descr": "Elementary Arabic",
+            "crse_id": "001280",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-06-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1026",
+            "descr": "Intensive Introductory Arabic",
+            "crse_id": "040786",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-02-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1060",
+            "descr": "Accelerated Elementary Arabic",
+            "crse_id": "047343",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-03-26",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1559",
+            "descr": "New Course in Arabic",
+            "crse_id": "044207",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-04-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2010",
+            "descr": "Intermediate Arabic",
+            "crse_id": "001284",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-06-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2016",
+            "descr": "Intensive Intermediate Arabic",
+            "crse_id": "040787",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2017",
+            "descr": "Intermediate Modern Standard Arabic I",
+            "crse_id": "047914",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-11-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2020",
+            "descr": "Intermediate Arabic",
+            "crse_id": "001285",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-06-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2026",
+            "descr": "Intensive Intermediate Arabic",
+            "crse_id": "040788",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2027",
+            "descr": "Intermediate Modern Standard Arabic II",
+            "crse_id": "048057",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-11-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2060",
+            "descr": "Accelerated Intermediate Arabic II",
+            "crse_id": "047925",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2070",
+            "descr": "Accelerated Pre-Advanced Arabic",
+            "crse_id": "048081",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-03-11",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2250",
+            "descr": "Conversational Arabic",
+            "crse_id": "001288",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2256",
+            "descr": "Introduction to Colloquial Arabic I",
+            "crse_id": "043090",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2266",
+            "descr": "Introduction to Colloquial Arabic II",
+            "crse_id": "043091",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3010",
+            "descr": "Advanced Arabic I",
+            "crse_id": "001294",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3019",
+            "descr": "Language House Conversation",
+            "crse_id": "001340",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3020",
+            "descr": "Advanced Arabic II",
+            "crse_id": "001295",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3230",
+            "descr": "Arabic Conversation and Composition",
+            "crse_id": "001297",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3259",
+            "descr": "Advanced Arabic for Business",
+            "crse_id": "046596",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3430",
+            "descr": "Let Us Sing: Arabic Poetry and Songs",
+            "crse_id": "047973",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in Arabic",
+            "crse_id": "041287",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-12-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3672",
+            "descr": "Review of Arabic Grammar",
+            "crse_id": "041510",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3810",
+            "descr": "Modern Arabic Fiction",
+            "crse_id": "039526",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4010",
+            "descr": "Advanced Arabic III",
+            "crse_id": "040456",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4020",
+            "descr": "Advanced Arabic IV",
+            "crse_id": "040457",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4120",
+            "descr": "Introduction to Arabic Drama",
+            "crse_id": "041360",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-10-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4245",
+            "descr": "Readings in Classical Arabic Prose",
+            "crse_id": "044681",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-05-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4450",
+            "descr": "The Other in Premodern Arabic Sources",
+            "crse_id": "044414",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-10-03",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in Arabic",
+            "crse_id": "039481",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-03-28",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4993",
+            "descr": "Independent Study in Arabic",
+            "crse_id": "001307",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5245",
+            "descr": "Readings in Classical Arabic Prose",
+            "crse_id": "044653",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-04-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5410",
+            "descr": "Advanced Arabic III",
+            "crse_id": "041178",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5420",
+            "descr": "Advanced Arabic IV",
+            "crse_id": "041170",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5430",
+            "descr": "Let Us Sing: Arabic Poetry and Songs",
+            "crse_id": "048051",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-02-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in Arabic",
+            "crse_id": "041288",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5810",
+            "descr": "Modern Arabic Fiction",
+            "crse_id": "039702",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-17",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6559",
+            "descr": "New course in Arabic",
+            "crse_id": "041464",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6672",
+            "descr": "Review of Arabic Grammar",
+            "crse_id": "041465",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7120",
+            "descr": "Introduction to Arabic Drama",
+            "crse_id": "037375",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-10-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8559",
+            "descr": "New Course in Arabic",
+            "crse_id": "042895",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-09-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8993",
+            "descr": "Independent Study in Arabic",
+            "crse_id": "001329",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

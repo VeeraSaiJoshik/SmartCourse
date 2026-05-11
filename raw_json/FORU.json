@@ -1,0 +1,52 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1500",
+            "descr": "Introduction to the Forums",
+            "crse_id": "044094",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1510",
+            "descr": "Continuing the Forum",
+            "crse_id": "044372",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-09-16",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2500",
+            "descr": "Forum Capstone Experience",
+            "crse_id": "044895",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

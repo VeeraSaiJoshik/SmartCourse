@@ -1,0 +1,20 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6000",
+            "descr": "Introduction to Environmental Humanities",
+            "crse_id": "046144",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-10-16",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

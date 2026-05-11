@@ -1,0 +1,132 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3510",
+            "descr": "Major British and American Writers of the Twentieth Century",
+            "crse_id": "012588",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-02-17",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in Modern and Contemporary Literature.",
+            "crse_id": "039086",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-07-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3830",
+            "descr": "Being Human: Race, Technology, and the Arts",
+            "crse_id": "044911",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in Modern and Contemporary Literature",
+            "crse_id": "039087",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-02-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in Modern & Contemporary Lit",
+            "crse_id": "040736",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-10-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8559",
+            "descr": "New Course in Modern and Contemporary Literature",
+            "crse_id": "039088",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-04-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9520",
+            "descr": "Seminar in Comparative Literature I, II",
+            "crse_id": "037463",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-04-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9559",
+            "descr": "New Course in Modern and Contemporary Literature",
+            "crse_id": "039089",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-04-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

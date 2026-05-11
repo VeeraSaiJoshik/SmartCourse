@@ -1,0 +1,52 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in English Pedagogy",
+            "crse_id": "045117",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-03-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8559",
+            "descr": "New Course in Pedagogy",
+            "crse_id": "039153",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-05-03",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9559",
+            "descr": "New Course in Pedagogy",
+            "crse_id": "039154",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-05-03",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

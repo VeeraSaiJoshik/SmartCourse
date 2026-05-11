@@ -1,0 +1,180 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2084",
+            "descr": "French Cinema",
+            "crse_id": "048072",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-03-12",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2510",
+            "descr": "Topics in Medieval Literature",
+            "crse_id": "014722",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-10-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2552",
+            "descr": "French Culture (subtitle will be added to reflect chosen topic)",
+            "crse_id": "042848",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-17",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2553",
+            "descr": "J-Term in Paris",
+            "crse_id": "041647",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-10-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2555",
+            "descr": "J-Term in Dakar",
+            "crse_id": "047442",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-09-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2580",
+            "descr": "Topics in French and Francophone Culture",
+            "crse_id": "014721",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course French Cultural Topics",
+            "crse_id": "042534",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3584",
+            "descr": "Topics in French Cinema",
+            "crse_id": "014728",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-02-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3814",
+            "descr": "Gender, Sexuality, Identity in Premodern France",
+            "crse_id": "044468",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-10-28",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4540",
+            "descr": "The International Enlightenment",
+            "crse_id": "042057",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in French in Translation",
+            "crse_id": "040723",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

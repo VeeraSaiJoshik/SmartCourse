@@ -1,0 +1,20 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6000",
+            "descr": "Introduction to Premodern Cultures and Communities",
+            "crse_id": "046834",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

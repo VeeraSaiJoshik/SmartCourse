@@ -1,0 +1,1444 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2000",
+            "descr": "Introduction to Kinesiology",
+            "crse_id": "042094",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2200",
+            "descr": "Motor Development",
+            "crse_id": "009121",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-11-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2410",
+            "descr": "Group Exercise Instruction",
+            "crse_id": "043640",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-02-12",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2420",
+            "descr": "Introduction to Personal Training",
+            "crse_id": "043639",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-02-12",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2850",
+            "descr": "Medical Terminology",
+            "crse_id": "042975",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3210",
+            "descr": "Kinesiology Individuals Disabilities",
+            "crse_id": "009099",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3211",
+            "descr": "Kinesiology Individuals Disabilities Lab",
+            "crse_id": "009115",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3400",
+            "descr": "Nutrition",
+            "crse_id": "009128",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3410",
+            "descr": "Exercise Physiology",
+            "crse_id": "009117",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3420",
+            "descr": "Contemporary Health Issues",
+            "crse_id": "009125",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3430",
+            "descr": "Physical Activities in Health Disparities",
+            "crse_id": "046562",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-09-30",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3440",
+            "descr": "Psychology of Sport and Physical Activity",
+            "crse_id": "048307",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3450",
+            "descr": "Exercise and Nutrition Medicine",
+            "crse_id": "044387",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-09-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3500",
+            "descr": "Special Topics in Kinesiology",
+            "crse_id": "043152",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-24",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3600",
+            "descr": "Musculoskeletal Anatomy",
+            "crse_id": "009105",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3601",
+            "descr": "Musculoskeletal Anatomy Lab I",
+            "crse_id": "042824",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3615",
+            "descr": "Service Learning in Sports Medicine Athletic Training",
+            "crse_id": "044131",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3616",
+            "descr": "Service Learning in Acute Care Mobility",
+            "crse_id": "047010",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-22",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3617",
+            "descr": "Service Learning in Medical Fitness",
+            "crse_id": "047011",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3620",
+            "descr": "Biomechanics/Motor Control of Human Movement",
+            "crse_id": "009106",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3630",
+            "descr": "Emergency Medical Care",
+            "crse_id": "009126",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3640",
+            "descr": "Psychological Aspects of Health",
+            "crse_id": "047303",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-26",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3660",
+            "descr": "Neuroscience of Exercise",
+            "crse_id": "043490",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-10-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3700",
+            "descr": "Sociology of Sport",
+            "crse_id": "048060",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-03-11",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4000",
+            "descr": "Practicum in Kinesiology",
+            "crse_id": "009122",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4230",
+            "descr": "Disability and Sport\n\n** available as of 08/01/2026",
+            "crse_id": "048626",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4400",
+            "descr": "Nutrition and Athletic Performance",
+            "crse_id": "044197",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-03-30",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4420",
+            "descr": "Health and Wellbeing Capstone Seminar",
+            "crse_id": "044863",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-09-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4430",
+            "descr": "Clinical Ex Phys: Theoretical & Applied Basis for Ex Testing & Prescription",
+            "crse_id": "045334",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-09-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4600",
+            "descr": "Athletic Injuries",
+            "crse_id": "009160",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4601",
+            "descr": "Athletic Injuries Lab",
+            "crse_id": "040719",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4801",
+            "descr": "Kinesiology Undergraduate Scholar Program 1",
+            "crse_id": "047284",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4802",
+            "descr": "Kinesiology Undergraduate Scholar Program 2",
+            "crse_id": "047285",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-02-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4993",
+            "descr": "Independent Study",
+            "crse_id": "043114",
+            "crse_offer_nbr": "1",
+            "effdt": "1901-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5110",
+            "descr": "Elementary Pedagogy",
+            "crse_id": "009108",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5220",
+            "descr": "Prog Plan & Evaluation Kinesiology",
+            "crse_id": "009174",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5230",
+            "descr": "Disability and Sport",
+            "crse_id": "039770",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5240",
+            "descr": "Kinesiology Developmental Disabilities",
+            "crse_id": "009236",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5250",
+            "descr": "Kinesiology for Children Severe Disabilities",
+            "crse_id": "009237",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5260",
+            "descr": "Adapted Physical Education: Physically and Sensory Impaired",
+            "crse_id": "009287",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5270",
+            "descr": "Physical Education for Children with Autism",
+            "crse_id": "043792",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-08-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5280",
+            "descr": "Seminar in Adapted Physical Education",
+            "crse_id": "043636",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5430",
+            "descr": "Advanced Exercise Physiology",
+            "crse_id": "009219",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5432",
+            "descr": "Human Circulatory Physiology: Regulation/Adaptation",
+            "crse_id": "044862",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-09-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5440",
+            "descr": "Exercise Physiology Laboratory",
+            "crse_id": "009220",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5450",
+            "descr": "Exercise Principles for Health, Fitness & Chronic Disease",
+            "crse_id": "039785",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5460",
+            "descr": "Clinical Exercise Testing, Evaluation and Prescription",
+            "crse_id": "039786",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5470",
+            "descr": "Metabolic Adaptations to Exercise",
+            "crse_id": "009284",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5475",
+            "descr": "Seminar in Exercise Physiology",
+            "crse_id": "043638",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-04-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5480",
+            "descr": "Exercise Intervention in Disease",
+            "crse_id": "009285",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5485",
+            "descr": "Life Cycle Nutrition",
+            "crse_id": "044388",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-09-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5495",
+            "descr": "Human Physiology",
+            "crse_id": "044649",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-04-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5500",
+            "descr": "Selected Topics",
+            "crse_id": "043117",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-10-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5700",
+            "descr": "Foundational Athletic Training Skills & Emergency",
+            "crse_id": "044582",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5710",
+            "descr": "Anatomy and Functional Kinesiology",
+            "crse_id": "044583",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5715",
+            "descr": "Clinical Practicum",
+            "crse_id": "044584",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5720",
+            "descr": "Assessment and Intervention I",
+            "crse_id": "044585",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5725",
+            "descr": "Therapeutic Interventions in Athletic Training",
+            "crse_id": "044586",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5730",
+            "descr": "Medical Aspects of Athletic Training",
+            "crse_id": "044587",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5735",
+            "descr": "Clinical Practicum II",
+            "crse_id": "044588",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5740",
+            "descr": "Assessment and Intervention of Injury II",
+            "crse_id": "044714",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-05-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5745",
+            "descr": "Evidence Based Sports Medicine I",
+            "crse_id": "046455",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-06-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5750",
+            "descr": "Assessment and Intervention of Concussion, Head and Cervical Spine",
+            "crse_id": "044715",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-05-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5760",
+            "descr": "Princples of Strength and Conditioning",
+            "crse_id": "044848",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-09-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5765",
+            "descr": "Clinical Practicum III",
+            "crse_id": "044717",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-05-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5770",
+            "descr": "Evidence Based Sports Medicine II",
+            "crse_id": "046456",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-06-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5775",
+            "descr": "Clinical Practicum IV",
+            "crse_id": "044716",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5980",
+            "descr": "Practicum",
+            "crse_id": "045781",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-10-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5993",
+            "descr": "Independent Study",
+            "crse_id": "043113",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-02-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6400",
+            "descr": "Changing Behavior to Improve Diet and Physical Activity",
+            "crse_id": "044656",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-04-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6710",
+            "descr": "Administration Strategies in Athletic Training",
+            "crse_id": "044801",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6715",
+            "descr": "Translational Research in Sport Medicine I",
+            "crse_id": "046651",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-02-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6720",
+            "descr": "Psychosocial Aspects of Injury",
+            "crse_id": "044721",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6725",
+            "descr": "Clinical Immersive I",
+            "crse_id": "044720",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6730",
+            "descr": "Human Performance in Sports Medicine",
+            "crse_id": "044719",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6735",
+            "descr": "Translational Research In Sport Medicine II",
+            "crse_id": "046652",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-02-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6740",
+            "descr": "Athletic Training Seminar",
+            "crse_id": "044803",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6745",
+            "descr": "Translational Research in Sport Medicine III",
+            "crse_id": "046653",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-02-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6755",
+            "descr": "Clinical Practicum V",
+            "crse_id": "044802",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7400",
+            "descr": "Lifestyle Intervention and Comprehensive Care in Cardiopulmonary Rehab",
+            "crse_id": "039787",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7410",
+            "descr": "Principles and Practice of Cardiopulmonary Rehabilitation",
+            "crse_id": "039790",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8500",
+            "descr": "Selected Topics",
+            "crse_id": "043116",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-04-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8630",
+            "descr": "Readings in Sports Medicine Research",
+            "crse_id": "043659",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8980",
+            "descr": "Practicum",
+            "crse_id": "043073",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-02-06",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8998",
+            "descr": "Master's Research Internship",
+            "crse_id": "043121",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8999",
+            "descr": "Master's Thesis",
+            "crse_id": "043120",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9740",
+            "descr": "Internship in College Teaching or Supervision",
+            "crse_id": "043132",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9993",
+            "descr": "Independent Study",
+            "crse_id": "043112",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-02-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9998",
+            "descr": "Doctoral Research Apprenticeship",
+            "crse_id": "043072",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9999",
+            "descr": "Doctoral Dissertation",
+            "crse_id": "043115",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

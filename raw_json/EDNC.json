@@ -1,0 +1,292 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3986",
+            "descr": "Youth and Social Innovation Internship",
+            "crse_id": "046886",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-10-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4501",
+            "descr": "Literacy Academy",
+            "crse_id": "043024",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4502",
+            "descr": "Effective Small Group Reading Instruction Grades K-2",
+            "crse_id": "043025",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4503",
+            "descr": "Effective Small Group Reading Instruction Grades 3-5",
+            "crse_id": "043026",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4504",
+            "descr": "Reading Application Workshops (Phonological Awareness, Phonics, Fluency)",
+            "crse_id": "043027",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4505",
+            "descr": "George Graham Lecture in Reading",
+            "crse_id": "043028",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4506",
+            "descr": "Word Study Instructional Modules",
+            "crse_id": "043029",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4507",
+            "descr": "Integrating Reading & Writing Instruction with the Nonfiction ELA Standards",
+            "crse_id": "043030",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4508",
+            "descr": "Support for Literacy Coaches",
+            "crse_id": "043031",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "4509",
+            "descr": "Book Buddies: A Tutorial Model for Reading Intervention",
+            "crse_id": "044995",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-12-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "7800",
+            "descr": "Public School Law in K-12 Education",
+            "crse_id": "042742",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "7801",
+            "descr": "Leadership and Administrative Issues in K-12 Education",
+            "crse_id": "042743",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "7802",
+            "descr": "Instructional Issues in K-12 Education",
+            "crse_id": "042744",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "7803",
+            "descr": "Human Resources in K-12 Education",
+            "crse_id": "042745",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "7804",
+            "descr": "Financial Issues in K-12 Education",
+            "crse_id": "042746",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "7805",
+            "descr": "Internship for K-12 Education Leaders",
+            "crse_id": "042747",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "7806",
+            "descr": "Practicum for K-12 Education Leaders",
+            "crse_id": "042748",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": "7807",
+            "descr": "Special Education Module",
+            "crse_id": "042749",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,132 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3500",
+            "descr": "Studies in American Literature",
+            "crse_id": "011373",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-10-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in American Literature",
+            "crse_id": "039073",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-10-11",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3570",
+            "descr": "Contemporary Ethnic American Fiction",
+            "crse_id": "011358",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-04-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in American Literature To 1900",
+            "crse_id": "039074",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-07-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in American Studies",
+            "crse_id": "041158",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-04-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8520",
+            "descr": "Major American Authors",
+            "crse_id": "011442",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-03-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8559",
+            "descr": "New Course in American Literature",
+            "crse_id": "039075",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-09-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9559",
+            "descr": "New Course in American Literature To 1900",
+            "crse_id": "039076",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-04-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

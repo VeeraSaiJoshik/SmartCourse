@@ -1,0 +1,68 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1010",
+            "descr": "Introduction to Maya K'iche' I",
+            "crse_id": "044069",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-12-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1020",
+            "descr": "Introduction to Maya K'iche' II",
+            "crse_id": "043993",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-05-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2010",
+            "descr": "Intermediate Maya K'iche' I",
+            "crse_id": "044161",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-05-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2020",
+            "descr": "Intermediate Maya K'iche' II",
+            "crse_id": "044162",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-05-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

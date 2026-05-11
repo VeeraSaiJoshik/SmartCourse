@@ -1,0 +1,436 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5550",
+            "descr": "Neural Development and Regeneration",
+            "crse_id": "042520",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5559",
+            "descr": "New Course in Biomedical Sciences",
+            "crse_id": "038565",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6000",
+            "descr": "Core Course in Integrative Biosciences",
+            "crse_id": "042268",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6559",
+            "descr": "New Course in Biomedical Sciences",
+            "crse_id": "038566",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7100",
+            "descr": "Research Ethics",
+            "crse_id": "038079",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7559",
+            "descr": "New Course in Biomedical Sciences",
+            "crse_id": "038567",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8030",
+            "descr": "Current Topics in Genome Sciences",
+            "crse_id": "041433",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8075",
+            "descr": "Recent Advances in Public Health Genomics",
+            "crse_id": "045685",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8080",
+            "descr": "Metascience of Experimental Biology I",
+            "crse_id": "045787",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8081",
+            "descr": "Metascience of Experimental Biology II",
+            "crse_id": "047378",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8091",
+            "descr": "CVRC Seminars",
+            "crse_id": "038107",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8131",
+            "descr": "Topics in the Molecular Basis of Human Disease",
+            "crse_id": "038086",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8132",
+            "descr": "Topics in the Molecular Basis of Human Disease",
+            "crse_id": "038087",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8171",
+            "descr": "M.D./Ph.D. Research in Progress Colloquium",
+            "crse_id": "038090",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8172",
+            "descr": "MD/PhD Research in Progress Colloquium",
+            "crse_id": "038091",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8195",
+            "descr": "Biotech Industrial Externship",
+            "crse_id": "045159",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8380",
+            "descr": "Practical Biomedical Statistics I",
+            "crse_id": "024120",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8382",
+            "descr": "Practical Biomedical Statistics II",
+            "crse_id": "044058",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8401",
+            "descr": "The Essentials of Translational Science",
+            "crse_id": "045250",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8559",
+            "descr": "New Course in Biomedical Sciences",
+            "crse_id": "038568",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8900",
+            "descr": "Resilience for Biomedical Researchers",
+            "crse_id": "047395",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-29",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8987",
+            "descr": "Non-topical Research: Research in Global Biothreats Bioinformatics",
+            "crse_id": "046943",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-12-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8993",
+            "descr": "Non-Topical Research: Visiting Research Graduate Traineeship Program",
+            "crse_id": "045146",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8995",
+            "descr": "Topical Research: Research in Biomedical Sciences",
+            "crse_id": "042296",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9559",
+            "descr": "New Course in Biomedical Sciences",
+            "crse_id": "038569",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9998",
+            "descr": "Non-Topical Research",
+            "crse_id": "038118",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "9999",
+            "descr": "Non-Topical Research",
+            "crse_id": "038119",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

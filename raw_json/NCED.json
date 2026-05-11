@@ -1,0 +1,52 @@
+{
+    "courses": [
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 187",
+            "descr": "Succeeding with Difficult Conversations",
+            "crse_id": "041412",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 500",
+            "descr": "Contemporary Issues in Ldrshp: The Role of Law Enforcement in Nazi Germany",
+            "crse_id": "048433",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 600",
+            "descr": "MPS Comprehensive Exam",
+            "crse_id": "046723",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

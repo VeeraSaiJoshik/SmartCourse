@@ -1,0 +1,116 @@
+{
+    "courses": [
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5010",
+            "descr": "Cybersecurity Management",
+            "crse_id": "004336",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5020",
+            "descr": "Security Policy Development and Assessment",
+            "crse_id": "004337",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5030",
+            "descr": "Designing Dynamic Security Architecture",
+            "crse_id": "004338",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5040",
+            "descr": "Creating and Conducting a Security Assessment",
+            "crse_id": "004339",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5060",
+            "descr": "Understanding Technology Used in an Open Access Environment",
+            "crse_id": "004341",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5100",
+            "descr": "Cyber Law, Regulation, and Ethics",
+            "crse_id": "042721",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-04-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6000",
+            "descr": "Applied Wireless Network Security",
+            "crse_id": "041300",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

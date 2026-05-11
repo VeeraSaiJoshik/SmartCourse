@@ -1,0 +1,148 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3640",
+            "descr": "Research Methods and Data Analysis in Public Policy",
+            "crse_id": "042161",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3650",
+            "descr": "Choice and Consequences: The Economics of Public Policy",
+            "crse_id": "042162",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6100",
+            "descr": "Economics of Public Policy I",
+            "crse_id": "032139",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-02-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6150",
+            "descr": "Research Methods & Data Analysis I",
+            "crse_id": "032141",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-02-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7035",
+            "descr": "Benefit-Cost Analysis",
+            "crse_id": "041847",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7110",
+            "descr": "Economics of Public Policy II",
+            "crse_id": "032140",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7120",
+            "descr": "Economics of Social Insurance and Welfare Programs",
+            "crse_id": "046570",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7160",
+            "descr": "Research Methods and Data Analysis II",
+            "crse_id": "038283",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "7220",
+            "descr": "Advance Topics in Impact Evaluations",
+            "crse_id": "045119",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

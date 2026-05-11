@@ -1,0 +1,260 @@
+AAS - African-American & African
+ACCT - Accounting
+AIRS - Air Science
+ALAR - Arch & Landscape Arch
+AM - Applied Mechanics
+AMST - American Studies
+ANTH - Anthropology
+APMA - Applied Mathematics
+ARAB - Arabic
+ARAD - Arts Administration
+ARAH - History of Art & Architecture
+ARCH - Architecture
+ARCY - Archaeology
+ARH - Architectural History
+ARTH - History of Art
+ARTR - Arabic in Translation
+ARTS - Studio Art
+ASL - American Sign Language
+ASTR - Astronomy
+BENG - Bengali
+BIMS - Biomedical Sciences
+BIOC - Biochemistry
+BIOE - Bioethics
+BIOL - Biology
+BIOM - Biomedical Engineering
+BIOP - Biophysics
+BME - Biomedical Engineering
+BUS - Business
+CASS - College Art Scholars Seminar
+CE - Civil Engineering
+CELL - Cell Biology
+CGBM - Commerce General Business
+CHE - Chemical Engineering
+CHEM - Chemistry
+CHIN - Chinese
+CHRK - Cherokee Language and Culture
+CHTR - Chinese in Translation
+CJ - Criminal Justice
+CLAS - Classics
+COBI - Computational Biology
+COGS - Cognitive Science
+COLA - College Advising Seminar
+COMM - Commerce
+CONC - Commerce Non-Credit
+CPE - Computer Engineering
+CPLT - Comparative Literature
+CREO - Creole
+CS - Computer Science
+DANC - Dance
+DEM - Democracy Initiative
+DH - Digital Humanities
+DRAM - Drama
+DS - Data Science
+EALC - East Asian Lang, Lit & Cult
+EAST - East Asian Studies
+EBUS - Engineering Business
+ECE - Electrical & Computer Engr
+ECON - Economics
+EDHS - Human Services
+EDIS - Curriculum, Inst & Spec Ed
+EDLF - Leadership, Foundations Policy
+EDNC - Education Non-Credit
+EGMT - Engagement
+ELA - Engaging the Liberal Arts
+ENAM - American Literature
+ENCR - Criticism
+ENCW - Creative Writing
+ENEC - Restoration & 18th C Lit
+ENGI - Engineering Grad Internship
+ENGL - English Literature
+ENGN - Genre Studies
+ENGR - Engineering
+ENLS - Language Study
+ENMC - Modern & Contemporary Lit
+ENMD - Medieval Literature
+ENNC - Nineteenth-Century British Lit
+ENPG - Pedagogy
+ENPW - Poetry Writing
+ENRN - Renaissance Literature
+ENSP - Special Topics in Literature
+ENTP - Entrepreneurship
+ENVH - Environmental Humanities
+ENWR - English Writing
+EP - Engineering Physics
+ESL - English as a Second Language
+ETP - Enviro Thought & Practice
+EURS - European Studies
+EVAT - Atmospheric Sciences
+EVEC - Ecology
+EVGE - Geosciences
+EVHY - Hydrology
+EVSC - Environmental Sciences
+FORU - Forum
+FREN - French
+FRLN - Foreign Language Exempt Mod
+FRTR - French in Translation
+GBAC - Grad Business Analytics Comm.
+GBUS - Graduate Business
+GCCS - Global Commerce in Culture/Soc
+GCNL - Clinical Nurse Leader
+GDS - Global Development Studies
+GERM - German
+GETR - German in Translation
+GHSS - Grad Humanities & Social Sci
+GNUR - Graduate Nursing
+GREE - Greek
+GSCI - Grad Biological & Physical Sci
+GSGS - GS-Global Studies
+GSMS - GS: Middle East & S Asia
+GSSJ - GS-Security and Justice
+GSVS - GS-Environments & Sustainabil
+HBIO - Human Biology
+HEBR - Hebrew
+HETR - Hebrew in Translation
+HHE - Health Humanities & Ethics
+HIAF - African History
+HIEA - East Asian History
+HIEU - European History
+HILA - Latin American History
+HIME - Middle Eastern History
+HIND - Hindi
+HISA - South Asian History
+HIST - General History
+HIUS - United States History
+HR - Human Resources
+HSCI - College Science Seminar
+HUMS - Humanistic Studies
+IHGC - Humanities & Global Cultures
+IMP - Interdisciplinary Thesis
+INST - Interdisciplinary Studies
+ISBU - IS-Business
+ISCP - IS-Capstone Project
+ISLS - IS-Liberal Studies Seminar
+ISSS - IS-Social Sciences
+ISWG - Wise/General Elective
+ISWH - Wise/Humanities
+ISWM - Wise/Math
+ISWN - Wise/Natural Sciences
+ISWS - Wise/Social Sciences
+IT - Informational Technology
+ITAL - Italian
+ITTR - Italian in Translation
+JAPN - Japanese
+JPTR - Japanese in Translation
+JWST - Jewish Studies
+KICH - Maya K'iche'
+KINE - Kinesiology
+KLPA - Lifetime Physical Activity
+KOR - Korean
+KRTR - Korean in Translation
+LASE - Liberal Arts Seminar
+LAST - Latin American Studies
+LATI - Latin
+LAW - Law
+LING - Linguistics
+LNGS - General Linguistics
+LPPA - Public Policy - Analysis
+LPPL - Public Policy - Leadership
+LPPP - Public Policy - Policy
+LPPS - Public Policy - Substance
+MAE - Mechanical & Aero Engr
+MALA - Malagasy
+MATH - Mathematics
+MDST - Media Studies
+MED - Medicine
+MESA - Middle Eastern & South Asian
+MEST - Middle Eastern Studies
+MICR - Microbiology
+MISC - Military Science
+MSE - Materials Science & Engr
+MSP - Medieval Studies
+MUBD - Music-Marching Band
+MUEN - Music-Ensembles
+MUPF - Music-Private Instruction
+MUSI - Music
+NASC - Naval Science
+NCAR - NC-Arch & Environment Design
+NCBM - NC-Business & Management
+NCCJ - NC-Criminal Justice
+NCDS - Non-Credit Data Science
+NCED - NC-Education
+NCPR - NC-Professional Review
+NESC - Neuroscience
+NUCO - Nursing Core
+NUIP - Nursing Interprofessional
+NURS - Nursing
+PATH - Pathology
+PAVS - Pavilion Seminars
+PC - Procurement & Contracts Mgmt
+PERS - Persian
+PETR - Persian in Translation
+PHAR - Pharmacology
+PHDP - PhDP
+PHIL - Philosophy
+PHS - Public Health Sciences
+PHY - Physiology
+PHYS - Physics
+PLAC - Planning Application
+PLAD - Departmental Seminar
+PLAN - Urban & Environ Planning
+PLAP - American Politics
+PLCP - Comparative Politics
+PLIR - International Relations
+PLPT - Political Theory
+PLSK - Personal Skills
+PMCC - Premod Cultures & Communities
+POL - Polish
+PORT - Portuguese
+POTR - Portuguese in Translation
+PPL - Politic Phil, Policy & Law
+PSCJ - PS-Criminal Justice
+PSED - PS-Education
+PSHM - PS-Health Sciences Management
+PSHP - PS-Health Policy
+PSLP - PS-Leadership Program
+PSPA - PS-Public Administration
+PSPL - PS-Political Leadership
+PSPM - PS-Project Management
+PSPS - Prof Studies - Public Safety
+PST - Political & Social Thought
+PSTS - PS-Technology & Society
+PSYC - Psychology
+RELA - African Religions
+RELB - Buddhism
+RELC - Christianity
+RELG - General Religion
+RELH - Hinduism
+RELI - Islam
+RELJ - Judaism
+RELS - Religion-Special Topic
+RSC - Regional Studies Consortium
+RUSS - Russian
+RUTR - Russian in Translation
+SANS - Sanskrit
+SARC - Architecture School
+SAST - South Asian Studies
+SATR - South Asian Lit in Trans
+SEC - Cyber Security Analysis
+SEMS - Semester at Sea
+SLAV - Slavic
+SLFK - Slavic Folklore & Oral Lit
+SLTR - Slavic in Translation
+SOC - Sociology
+SPAN - Spanish
+SPTR - Spanish in Translation
+STAT - Statistics
+STS - Science, Tech & Society
+SWAH - Swahili
+SYS - Systems & Information Engr
+TBTN - Tibetan
+TURK - Turkish
+UD - UD
+UNST - University Studies
+URDU - Urdu
+USEM - University Seminar
+WGS - Women, Gender & Sexuality
+XHOS - Xhosa
+YIDD - Yiddish
+YITR - Yiddish in Translation
+ZFOR - Study Abroad

@@ -1,0 +1,164 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1010",
+            "descr": "Connecting Lives Through Literature",
+            "crse_id": "045829",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-09",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1070",
+            "descr": "Financial Capability",
+            "crse_id": "046785",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-07-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1080",
+            "descr": "Foundations in Business",
+            "crse_id": "046786",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-07-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1090",
+            "descr": "Processes, Challenges & Techniques: Entrepreneurship I",
+            "crse_id": "046846",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1091",
+            "descr": "Processes, Challenges & Techniques: Entrepreneurship II",
+            "crse_id": "046847",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6503",
+            "descr": "Special Topics in Curriculum, Instruction, and Classroom Assessment",
+            "crse_id": "037336",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-03-12",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6504",
+            "descr": "Special Topics in Adult Education",
+            "crse_id": "038310",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-05-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6506",
+            "descr": "Special Topics in Legal and Personnel Issues",
+            "crse_id": "037715",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-05-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6519",
+            "descr": "Special Topics in Higher Education",
+            "crse_id": "038312",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-05-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "6520",
+            "descr": "Special Topics:",
+            "crse_id": "038313",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

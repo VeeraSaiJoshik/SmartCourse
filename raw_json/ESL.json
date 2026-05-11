@@ -1,0 +1,244 @@
+{
+    "courses": [
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 801",
+            "descr": "Workplace Communication for English Language Learners",
+            "crse_id": "039062",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 806",
+            "descr": "Advanced Oral Communication",
+            "crse_id": "040745",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 901",
+            "descr": "ESL-Academic Writing I",
+            "crse_id": "022424",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 902",
+            "descr": "Advanced Writing II - ESL",
+            "crse_id": "022425",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 905",
+            "descr": "American Pronunciation and Conversation: Navigating Campus and Community",
+            "crse_id": "022428",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 907",
+            "descr": "Oral Communication: Negotiating the American Classroom",
+            "crse_id": "022430",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 909",
+            "descr": "Advanced Oral Communication: Academic Interaction & Research Presentations",
+            "crse_id": "022432",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 911",
+            "descr": "Classroom Communication: Teaching & Preparing for the Job Market",
+            "crse_id": "022434",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 912",
+            "descr": "Classroom Communication for Graduate Teaching Assistants II",
+            "crse_id": "022435",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 913",
+            "descr": "Academic Communications Seminar for Researchers- Oral Skills",
+            "crse_id": "022436",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 914",
+            "descr": "Academic Communication Seminar for Researchers - Writing Skills",
+            "crse_id": "022437",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 915",
+            "descr": "English for Academic Purposes",
+            "crse_id": "022503",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 916",
+            "descr": "Academic Communications Seminar for Researchers - Oral Skills Component",
+            "crse_id": "043145",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 917",
+            "descr": "Pronunciation Training",
+            "crse_id": "022433",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "5000",
+            "descr": "Conversational English Program",
+            "crse_id": "048147",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

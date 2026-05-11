@@ -1,0 +1,196 @@
+{
+    "courses": [
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1110",
+            "descr": "Hoos Got This: Life Skills and Learning Strategies at UVA",
+            "crse_id": "046585",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-22",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1500",
+            "descr": "Engaging the Liberal Arts: The First Year",
+            "crse_id": "044138",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-10-25",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "1559",
+            "descr": "New Course in Engaging the Liberal Arts",
+            "crse_id": "043773",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-11-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2110",
+            "descr": "Academic Realities and Strategies for Success",
+            "crse_id": "044987",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-12-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2500",
+            "descr": "Engaging the Liberal Arts: The Second Year",
+            "crse_id": "044137",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2559",
+            "descr": "New Course in Engaging the Liberal Arts",
+            "crse_id": "043774",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-10-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2600",
+            "descr": "Collect, Select, Reflect",
+            "crse_id": "044522",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-07-11",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "2610",
+            "descr": "Liberal Arts and the Health Professions",
+            "crse_id": "044617",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-03-27",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3500",
+            "descr": "Engaging the Liberal Arts: The Third Year",
+            "crse_id": "044271",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-10-25",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "3559",
+            "descr": "New Course in Engaging the Liberal Arts",
+            "crse_id": "044062",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4500",
+            "descr": "Engaging the Liberal Arts: The Fourth Year",
+            "crse_id": "044136",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-01-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "UGRD",
+            "catalog_nbr": "4559",
+            "descr": "New Course in Engaging the Liberal Arts",
+            "crse_id": "043775",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-04-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "courses": [
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 110",
+            "descr": "Data Science Fundamentals",
+            "crse_id": "046757",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-04-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 120",
+            "descr": "Data Science Projects",
+            "crse_id": "046756",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-04-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

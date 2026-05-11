@@ -1,0 +1,5060 @@
+{
+    "courses": [
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7100",
+            "descr": "Global Leadership Explorations - Part I",
+            "crse_id": "041739",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7101",
+            "descr": "Global Leadership Explorations - Part II",
+            "crse_id": "041740",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7102",
+            "descr": "Global Leadership Explorations - Part III",
+            "crse_id": "041907",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7103",
+            "descr": "Global Leadership Explorations - Part IV",
+            "crse_id": "041908",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7104",
+            "descr": "Global Leadership Explorations - Part V",
+            "crse_id": "041909",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-10-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7113",
+            "descr": "Global Leadership Explorations - Part III",
+            "crse_id": "043335",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-02-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7116",
+            "descr": "Explorations in Enterprise Leadership Part I",
+            "crse_id": "044932",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7118",
+            "descr": "Explorations in Enterprise Leadership - Part III",
+            "crse_id": "045097",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-02-23",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7119",
+            "descr": "Explorations in Enterprise Leadership- Part IV",
+            "crse_id": "045141",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-04-02",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7210",
+            "descr": "Leadership Communication",
+            "crse_id": "014813",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7215",
+            "descr": "Leadership Communication",
+            "crse_id": "015329",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7231",
+            "descr": "Global Economies and Markets",
+            "crse_id": "040332",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7232",
+            "descr": "Global Economies and Markets - Part II",
+            "crse_id": "040333",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-09-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7235",
+            "descr": "Global Economies and Markets - Part I",
+            "crse_id": "015330",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7236",
+            "descr": "Global Economies and Markets - Part II",
+            "crse_id": "038680",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7251",
+            "descr": "Financial Management and Policies - Part I",
+            "crse_id": "040334",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7252",
+            "descr": "Financial Management and Policies - Part II",
+            "crse_id": "040335",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7272",
+            "descr": "Accounting for Managers",
+            "crse_id": "040336",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7275",
+            "descr": "Accounting for Managers - Part I",
+            "crse_id": "015332",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7276",
+            "descr": "Accounting for Managers - Part II",
+            "crse_id": "038682",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7291",
+            "descr": "Marketing",
+            "crse_id": "041210",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7292",
+            "descr": "Marketing Part II",
+            "crse_id": "040337",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7295",
+            "descr": "Marketing Part I",
+            "crse_id": "015333",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7296",
+            "descr": "Marketing - Part II",
+            "crse_id": "038683",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7311",
+            "descr": "Operations Management",
+            "crse_id": "041159",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7312",
+            "descr": "Operations Management - Part II",
+            "crse_id": "040338",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7315",
+            "descr": "Operations Management Part I",
+            "crse_id": "015334",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7316",
+            "descr": "Operations Management - Part II",
+            "crse_id": "038674",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7341",
+            "descr": "Leading Organizations",
+            "crse_id": "040339",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7345",
+            "descr": "Leading Organizations - Part I",
+            "crse_id": "015335",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7346",
+            "descr": "Leading Organizations Part II",
+            "crse_id": "038676",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7351",
+            "descr": "Decision Analysis",
+            "crse_id": "040341",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7352",
+            "descr": "Decision Analysis - Part II",
+            "crse_id": "040342",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7355",
+            "descr": "Decision Analysis - Part I",
+            "crse_id": "015336",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7356",
+            "descr": "Decision Analysis - Part II",
+            "crse_id": "038678",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7380",
+            "descr": "Business Ethics (Part 1)",
+            "crse_id": "014824",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7400",
+            "descr": "Strategic Thinking and Action",
+            "crse_id": "014825",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7510",
+            "descr": "Business Resources Management Program",
+            "crse_id": "040697",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7600",
+            "descr": "Decision and Data Analytics",
+            "crse_id": "014836",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7601",
+            "descr": "Financial Reporting",
+            "crse_id": "014826",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7602",
+            "descr": "Global Financial Markets",
+            "crse_id": "014827",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7603",
+            "descr": "Valuation in Financial Markets",
+            "crse_id": "014828",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7605",
+            "descr": "Strategic Communication",
+            "crse_id": "014830",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7607",
+            "descr": "Establishing Yourself at Work",
+            "crse_id": "014832",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7608",
+            "descr": "General Management and Operational Effectiveness",
+            "crse_id": "014833",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7609",
+            "descr": "Entrepreneurial Thinking",
+            "crse_id": "014834",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7611",
+            "descr": "The Consulting Process",
+            "crse_id": "014835",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7612",
+            "descr": "Speaking about Business",
+            "crse_id": "041554",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7616",
+            "descr": "Leadership Ride: Lesson in Leadership - Gettysburg",
+            "crse_id": "043106",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7618",
+            "descr": "Effectual Entrepreneurship",
+            "crse_id": "043108",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7619",
+            "descr": "Paths to Power",
+            "crse_id": "044101",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7620",
+            "descr": "Interpersonal Communications",
+            "crse_id": "014837",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7805",
+            "descr": "Experiential Learning - Part I",
+            "crse_id": "039817",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7806",
+            "descr": "Experiential Learning-Part 11",
+            "crse_id": "039818",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7807",
+            "descr": "Experiential Learning-Part III",
+            "crse_id": "039819",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7808",
+            "descr": "Experiential Learning-Part IV",
+            "crse_id": "040647",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7809",
+            "descr": "Experiential Learning - Part V",
+            "crse_id": "039820",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7815",
+            "descr": "LR1: Leading Change\n\n** available as of 08/01/2026",
+            "crse_id": "015342",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7815",
+            "descr": "Leadership Residency 1-Leading Change",
+            "crse_id": "015342",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7816",
+            "descr": "LR2: Envisioning Your Future",
+            "crse_id": "015343",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7888",
+            "descr": "R1: Darden Business Foundations\n\n** available as of 08/01/2026",
+            "crse_id": "046758",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7888",
+            "descr": "Darden Business Foundations",
+            "crse_id": "046758",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-06-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7889",
+            "descr": "R2: Organizational and Individual Change",
+            "crse_id": "047219",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7899",
+            "descr": "Professional Advancement Course: Full-time MBA",
+            "crse_id": "047383",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7900",
+            "descr": "Professional Advancement Course",
+            "crse_id": "040642",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7901",
+            "descr": "Professional Advancement Course - Part I",
+            "crse_id": "043885",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-10-14",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7905",
+            "descr": "Business Fundamentals",
+            "crse_id": "044329",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "7994",
+            "descr": "Strategic Analysis and Consulting",
+            "crse_id": "045866",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8000T",
+            "descr": "Non-UVa Transfer/Test Credit",
+            "crse_id": "015143",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8005",
+            "descr": "Business and Transformation in the Southern Region of the US",
+            "crse_id": "015027",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8008",
+            "descr": "Democracy and Financial: Politics, Markets, and Institutions",
+            "crse_id": "045301",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8009",
+            "descr": "International Exchange",
+            "crse_id": "043371",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8010",
+            "descr": "International Exchange",
+            "crse_id": "042842",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8011",
+            "descr": "Ambicultural Strategy",
+            "crse_id": "044301",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8012",
+            "descr": "Deviant Marketing",
+            "crse_id": "044302",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-23",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8013",
+            "descr": "Strategic Corporate Governance",
+            "crse_id": "044303",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8014",
+            "descr": "Strategic Thinking",
+            "crse_id": "044304",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-23",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8015",
+            "descr": "Behavioral Decision Making",
+            "crse_id": "044305",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8016",
+            "descr": "Strategic Intuition and Eastern Philosophy",
+            "crse_id": "044306",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8018",
+            "descr": "Economic Inequality and Social Mobility",
+            "crse_id": "044308",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-23",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8019",
+            "descr": "Defining Moments",
+            "crse_id": "044309",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-24",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8022",
+            "descr": "Transforming Societies",
+            "crse_id": "043275",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8023",
+            "descr": "China in the World Economy",
+            "crse_id": "043284",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-07-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8024",
+            "descr": "Strategy Execution",
+            "crse_id": "043302",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8027",
+            "descr": "Interpersonal Behavior",
+            "crse_id": "044314",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-27",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8028",
+            "descr": "Corporate Strategic Leadership: Major Concepts from Strategy Consulting",
+            "crse_id": "045249",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-06-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8030",
+            "descr": "Challenges to Health Care: A System Overview",
+            "crse_id": "014841",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8031",
+            "descr": "IPADE Doing Business in Mexico",
+            "crse_id": "015028",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8033",
+            "descr": "Digital Marketing",
+            "crse_id": "041969",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-12-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8041",
+            "descr": "SSE Short Program: Stockholm",
+            "crse_id": "048594",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8042",
+            "descr": "The Spirit of the New Workplace",
+            "crse_id": "015038",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8045",
+            "descr": "Introduction to Real Estate Finance and Development",
+            "crse_id": "014842",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8046",
+            "descr": "Real Estate Finance\n\n** available as of 01/01/2027",
+            "crse_id": "048620",
+            "crse_offer_nbr": "1",
+            "effdt": "2027-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8047",
+            "descr": "Pricing",
+            "crse_id": "042274",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-06-12",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8049",
+            "descr": "EU in the World Economy",
+            "crse_id": "046769",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-06-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8051",
+            "descr": "Digital Operations",
+            "crse_id": "046404",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-05-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8052",
+            "descr": "Marketing Leadership",
+            "crse_id": "046397",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-05-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8053",
+            "descr": "Sustainable Global Value Chains",
+            "crse_id": "046398",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-05-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8055",
+            "descr": "Experiments and Causal Analytics",
+            "crse_id": "046399",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8056",
+            "descr": "Nonprofit Program for Board Fellows\n\n** available as of 08/01/2026",
+            "crse_id": "048624",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8058",
+            "descr": "Disruption, Response, and Transformation",
+            "crse_id": "046400",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-05-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8059",
+            "descr": "FinTech",
+            "crse_id": "046401",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8061",
+            "descr": "Emerging and Frontier Markets",
+            "crse_id": "046461",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-06-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8063",
+            "descr": "Telling Financial Stories",
+            "crse_id": "046402",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-05-05",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8065",
+            "descr": "Managing Sustainability from the Inside Out",
+            "crse_id": "046403",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-05-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8066",
+            "descr": "Leading Nonprofits: Strategy, Impact & Board Governance\n\n** available as of 08/01/2026",
+            "crse_id": "046428",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8066",
+            "descr": "Non-Profit Management, Metrics, and Impact Making in the Field",
+            "crse_id": "046428",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8067",
+            "descr": "Managing Innovation",
+            "crse_id": "046467",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-06-30",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8069",
+            "descr": "Whose Streets?!: ESG Strategies from Wall Street to Main Street",
+            "crse_id": "046572",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-10-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8072",
+            "descr": "User Experience (UX)",
+            "crse_id": "047029",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8075",
+            "descr": "Entrepreneurial Finance",
+            "crse_id": "044997",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-12-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8079",
+            "descr": "Doing Business in Argentina-Seizing Opportunities in Emerging Markets",
+            "crse_id": "045538",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-03-28",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8092",
+            "descr": "The Business of Advocacy: Public Policy and Regulated Industries",
+            "crse_id": "047384",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8100",
+            "descr": "Darden Internship Requirement",
+            "crse_id": "048255",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8106",
+            "descr": "Acquisition of Closely-Held Enterprises",
+            "crse_id": "015048",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8110",
+            "descr": "Humanitarianism and INGOs - Is the Model Fit for Purpose or Obselete?",
+            "crse_id": "046812",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-30",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8125",
+            "descr": "Data Storytelling",
+            "crse_id": "046201",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8130",
+            "descr": "Prototyping and Product Development I",
+            "crse_id": "014851",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8137",
+            "descr": "At Your Best - Resilience, Communication and Leadership",
+            "crse_id": "046199",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-11-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8149",
+            "descr": "Media & Entertainment Businesses",
+            "crse_id": "047046",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8151",
+            "descr": "Writing for Impact and Influence",
+            "crse_id": "047050",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8155",
+            "descr": "Talent Trailblazers: Leading Change and Managing Talent",
+            "crse_id": "045540",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8156",
+            "descr": "Creating a New Normal",
+            "crse_id": "046143",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-10-16",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8159",
+            "descr": "Healthcare Marketing",
+            "crse_id": "047043",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8160",
+            "descr": "Taxation of Mergers and Acquisitions",
+            "crse_id": "014854",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8163",
+            "descr": "Strategic Sourcing",
+            "crse_id": "047028",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-03-30",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8170",
+            "descr": "Managerial Finance",
+            "crse_id": "044742",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8171",
+            "descr": "International Corporate Finance",
+            "crse_id": "044743",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8172",
+            "descr": "Financial Crises and Civic Reaction",
+            "crse_id": "044763",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-21",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8173",
+            "descr": "Global Capital Markets United Kingdom",
+            "crse_id": "044769",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-22",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8174",
+            "descr": "Managing International Trade and Investments",
+            "crse_id": "044754",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8180",
+            "descr": "Hot Topics in Analytics",
+            "crse_id": "045124",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8190",
+            "descr": "Taxation and Management Decisions",
+            "crse_id": "014857",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8203",
+            "descr": "Business Ethics through Literature",
+            "crse_id": "014858",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8205",
+            "descr": "Marketing and Society",
+            "crse_id": "047042",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8210",
+            "descr": "Starting New Ventures",
+            "crse_id": "014859",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8240",
+            "descr": "Reading Seminar in Management I",
+            "crse_id": "014862",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8250",
+            "descr": "Reading Seminar in Management II",
+            "crse_id": "014863",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8255",
+            "descr": "Business of AI Reading Seminar",
+            "crse_id": "048377",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8260",
+            "descr": "The Practice of General Management",
+            "crse_id": "014864",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8265",
+            "descr": "Disruptive Strategy: Building and Sustaining a Successful Enterprise",
+            "crse_id": "047048",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-10-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8268",
+            "descr": "Leadership and Innovation in Education",
+            "crse_id": "045242",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-06-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8270",
+            "descr": "Reading Seminar in Management III: Thomas Jefferson",
+            "crse_id": "014865",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8274",
+            "descr": "Leadership When it Really Counts",
+            "crse_id": "045270",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-07-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8278",
+            "descr": "Leading in Uncertainty and Crisis",
+            "crse_id": "046523",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-09-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8279",
+            "descr": "Security Analysis & Valuation",
+            "crse_id": "046016",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-06-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8280",
+            "descr": "Introduction to Business Law",
+            "crse_id": "014866",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8285",
+            "descr": "Corporate Strategy",
+            "crse_id": "046496",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-08-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8290",
+            "descr": "Venture Capital Leadership",
+            "crse_id": "014867",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8296",
+            "descr": "Creating Value in the Metaverse",
+            "crse_id": "046768",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-06-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8297",
+            "descr": "GEMstone",
+            "crse_id": "046817",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8299",
+            "descr": "Games, Competition, and Cooperation",
+            "crse_id": "046818",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-06",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8304",
+            "descr": "Consumer Behavior",
+            "crse_id": "015057",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-08-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8305",
+            "descr": "East-West Strategy Seminar",
+            "crse_id": "015058",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8308",
+            "descr": "Leadership Learning Lab",
+            "crse_id": "015061",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8310",
+            "descr": "Competitive Dynamics",
+            "crse_id": "015062",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8314",
+            "descr": "The Better Futures Seminar\n\n** available as of 01/01/2027",
+            "crse_id": "048649",
+            "crse_offer_nbr": "1",
+            "effdt": "2027-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8317",
+            "descr": "Leading with Influence",
+            "crse_id": "045542",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-04-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8320",
+            "descr": "Leadership Communication During Times of Disruption and Transformation",
+            "crse_id": "045266",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-07-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8325",
+            "descr": "Markets, Government, and Society",
+            "crse_id": "046391",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-05-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8330",
+            "descr": "Business-Government Relations",
+            "crse_id": "014871",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8334",
+            "descr": "Consumer Insights in a Data-Driven World",
+            "crse_id": "047053",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8341",
+            "descr": "Women, Gender, & Work: Leadership Stories and Career Narratives",
+            "crse_id": "046767",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-06-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8345",
+            "descr": "Cybersecurity & Privacy",
+            "crse_id": "046373",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-04-23",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8376",
+            "descr": "Leadership Lessons of Eight Transformational US Presidents Part II",
+            "crse_id": "045244",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8378",
+            "descr": "Applied Security Analysis",
+            "crse_id": "047070",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-05-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8390",
+            "descr": "India in the World Economy",
+            "crse_id": "046015",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-06-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8391",
+            "descr": "Strategic Costing",
+            "crse_id": "046014",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-06-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8392",
+            "descr": "Hot Topics in Real Estate",
+            "crse_id": "046013",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-06-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8393",
+            "descr": "Societal Issues in Business",
+            "crse_id": "046012",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-06-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8394",
+            "descr": "Technology Innovation, Entrepreneurship & Policy",
+            "crse_id": "046011",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-06-25",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8395",
+            "descr": "Sustainability Measurement and Disclosure",
+            "crse_id": "046010",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8399",
+            "descr": "Data Analytics and Leadership Judgment in Sports Contexts",
+            "crse_id": "046009",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-06-25",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8400",
+            "descr": "General Managers Taking Action",
+            "crse_id": "015063",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8401",
+            "descr": "Cross-Cultural Internship",
+            "crse_id": "015064",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8403",
+            "descr": "Leadership and Theatre: Ethics, Innovation and Creativity",
+            "crse_id": "015066",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8410",
+            "descr": "Financial Statement Analysis",
+            "crse_id": "015073",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8412",
+            "descr": "People, Purpose, & the Power of Relationships",
+            "crse_id": "046881",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-10-04",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8423",
+            "descr": "Corporate Financial Strategies",
+            "crse_id": "014880",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8426",
+            "descr": "Derivative Securities: Options and Futures",
+            "crse_id": "014881",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8429",
+            "descr": "Managing Conflict and Leveraging Consensus",
+            "crse_id": "015089",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8439",
+            "descr": "Leadership and Cultures of Trust & Innovation",
+            "crse_id": "015099",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8444",
+            "descr": "Investments",
+            "crse_id": "015103",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8445",
+            "descr": "Quantitative Portfolio Management",
+            "crse_id": "015104",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8448",
+            "descr": "Ultimate Questions Responsible Mgmt & Value in Business",
+            "crse_id": "015107",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-05",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8450",
+            "descr": "Hot Topics in Finance",
+            "crse_id": "015109",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-04-22",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8453",
+            "descr": "Entrepreneurial Finance and Private Equity",
+            "crse_id": "014882",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8459",
+            "descr": "Innovation and Design Experience",
+            "crse_id": "039501",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8463",
+            "descr": "Business and Sustainability",
+            "crse_id": "038350",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-06-17",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8464",
+            "descr": "Hot Topics in Marketing",
+            "crse_id": "038399",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-06-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8465",
+            "descr": "Mgmt Planning & Control Sys",
+            "crse_id": "014848",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8466",
+            "descr": "Emerging Topics In Technology & Operations Management",
+            "crse_id": "039503",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8468",
+            "descr": "Organic Growth: The Innovation Challenge for Public Companies",
+            "crse_id": "040121",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8470",
+            "descr": "Corporate Financing",
+            "crse_id": "014885",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8471",
+            "descr": "ESG Investing",
+            "crse_id": "039629",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8476",
+            "descr": "Collaboration Lab",
+            "crse_id": "041079",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-07-12",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8481",
+            "descr": "Global Industry Economics",
+            "crse_id": "041731",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-07-08",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8484",
+            "descr": "Creativity & Design Thinking",
+            "crse_id": "041737",
+            "crse_offer_nbr": "1",
+            "effdt": "2011-07-18",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8489",
+            "descr": "Philosophy and Business: Business in Society",
+            "crse_id": "042276",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-06-12",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8490",
+            "descr": "Financial Institution and Markets",
+            "crse_id": "014887",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8493",
+            "descr": "AI in Marketing",
+            "crse_id": "047406",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8495",
+            "descr": "Prototyping and Product Development II",
+            "crse_id": "043928",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-12",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8496",
+            "descr": "Machine Learning and AI for Business",
+            "crse_id": "043875",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8497",
+            "descr": "Impact Investing",
+            "crse_id": "043929",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8498",
+            "descr": "Creating and Advancing Big Ideas",
+            "crse_id": "046882",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-10-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8499",
+            "descr": "Investment Mgmt Exec Student Investment Fund",
+            "crse_id": "045670",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8500",
+            "descr": "Special Topics Seminar",
+            "crse_id": "015124",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-13",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8510",
+            "descr": "Global Business Experience",
+            "crse_id": "015023",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-09-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8514",
+            "descr": "NOLS Experiential Leadership - Patagonia",
+            "crse_id": "044816",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-08-17",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8515",
+            "descr": "Economy in Transition-Cuba",
+            "crse_id": "044756",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8516",
+            "descr": "Adapting Products, Services and Business Models Emerging Mkts-Russia",
+            "crse_id": "044757",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-19",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8517",
+            "descr": "Addressing Tough Problems in Business and Society-India",
+            "crse_id": "044758",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8518",
+            "descr": "Creativity and Design in Barcelona",
+            "crse_id": "044768",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8519",
+            "descr": "Entrepreneurship and Innovation-Israel",
+            "crse_id": "044764",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-21",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8522",
+            "descr": "Luxury and Exports - Italy",
+            "crse_id": "045306",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8526",
+            "descr": "Global Competitiveness: A New Zealand Perspective",
+            "crse_id": "045307",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-08-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8529",
+            "descr": "Lessons from South Africa on Public-Private Sector Coop to Grow an Economy",
+            "crse_id": "044767",
+            "crse_offer_nbr": "1",
+            "effdt": "2017-06-22",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8530",
+            "descr": "Global Immersion",
+            "crse_id": "044478",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8601",
+            "descr": "Darden Prisoner Reentry Education Program (PREP)",
+            "crse_id": "047428",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8602",
+            "descr": "Darden Returning Citizens Reentry Program",
+            "crse_id": "045736",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-09-18",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8615",
+            "descr": "The Business of Media and Entertainment",
+            "crse_id": "046625",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-12-07",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8619",
+            "descr": "Leading Teams",
+            "crse_id": "042791",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-19",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8620",
+            "descr": "Marketing Strategy",
+            "crse_id": "014900",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8621",
+            "descr": "Project Management",
+            "crse_id": "042792",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-06-26",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8623",
+            "descr": "Financial Trading",
+            "crse_id": "014893",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8624",
+            "descr": "Management of Service Operations",
+            "crse_id": "042985",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-11-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8625",
+            "descr": "Mergers and Acquisitions",
+            "crse_id": "014895",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8626",
+            "descr": "Global Economics of Water",
+            "crse_id": "042983",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-11-07",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8627",
+            "descr": "Changing the World: Understanding Nonprofits",
+            "crse_id": "042986",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8629",
+            "descr": "Entrepreneurship Through Acquisition",
+            "crse_id": "047054",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-04-20",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8630",
+            "descr": "Marketing Analytics",
+            "crse_id": "014901",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8631",
+            "descr": "Optimization",
+            "crse_id": "042984",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8632",
+            "descr": "Digital Product Design",
+            "crse_id": "043482",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8633",
+            "descr": "Coding with GPT",
+            "crse_id": "043876",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8634",
+            "descr": "Interviewing Experiential Field-Based Elective (Part 1)",
+            "crse_id": "044063",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8635",
+            "descr": "Interviewing Experiential Field-Based Elective (Part 2)",
+            "crse_id": "044064",
+            "crse_offer_nbr": "1",
+            "effdt": "2015-12-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8636",
+            "descr": "Digital Product Management",
+            "crse_id": "045234",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-06-14",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8637",
+            "descr": "Minds and Machines: Flourishing in the Age of AI",
+            "crse_id": "047370",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-04-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8638",
+            "descr": "Artificial Intelligence and the Future of work",
+            "crse_id": "045269",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-07-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8639",
+            "descr": "Corporate Financial Restructuring",
+            "crse_id": "045290",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-07-11",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8640",
+            "descr": "Digital Capstone",
+            "crse_id": "045822",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-12-17",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8641",
+            "descr": "Venture Velocity",
+            "crse_id": "047072",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-05-03",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8642",
+            "descr": "ETA Velocity",
+            "crse_id": "048239",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8643",
+            "descr": "Leading Corporate Innovation",
+            "crse_id": "048244",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8644",
+            "descr": "Energy Finance",
+            "crse_id": "048241",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8645",
+            "descr": "Honor the Trad of Past While Confront the Chall of the Future-Dubai/Bahrain",
+            "crse_id": "045265",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-07-10",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8646",
+            "descr": "Sports Economics",
+            "crse_id": "048279",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8647",
+            "descr": "Let's Ponder That",
+            "crse_id": "048243",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8648",
+            "descr": "Venturing Lab",
+            "crse_id": "047233",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-11-29",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "GRAD",
+            "catalog_nbr": "8649",
+            "descr": "The Analects: Timeless Wisdom Confucian Thoughts Becoming Global Strategist",
+            "crse_id": "047385",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-22",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8650",
+            "descr": "Cases in Global Strategy Seminar",
+            "crse_id": "045573",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-04-23",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8652",
+            "descr": "Artificial Intelligence for Customer Growth",
+            "crse_id": "048256",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8653",
+            "descr": "Growth and Business in Emerging Markets",
+            "crse_id": "048257",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8655",
+            "descr": "Darden Capital Management I",
+            "crse_id": "048258",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8656",
+            "descr": "Darden Capital Management II",
+            "crse_id": "048259",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-05-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8666",
+            "descr": "Financial Crisis: Lessons for Democracy & Capitalism",
+            "crse_id": "047101",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8669",
+            "descr": "Building Experimentation Skills",
+            "crse_id": "047138",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-09-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8670",
+            "descr": "DEF Management Team (Darden Executive MBA Fund)",
+            "crse_id": "047139",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8672",
+            "descr": "Venture Capital Finance",
+            "crse_id": "047371",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-04-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8673",
+            "descr": "Managing Economic Uncertainty",
+            "crse_id": "047372",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-04-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8695",
+            "descr": "Managing Social Impact",
+            "crse_id": "046870",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-05-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8697",
+            "descr": "Global Client Projects I",
+            "crse_id": "046097",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8698",
+            "descr": "Global Client Projects II",
+            "crse_id": "046098",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8699",
+            "descr": "Global Client Projects III",
+            "crse_id": "042365",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8700",
+            "descr": "Darden Venturing Project",
+            "crse_id": "042364",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8701",
+            "descr": "Leading Strategic Change",
+            "crse_id": "015117",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8706",
+            "descr": "Leadership, Diversity and Leveraging Difference",
+            "crse_id": "043570",
+            "crse_offer_nbr": "1",
+            "effdt": "2014-11-11",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8707",
+            "descr": "Leadership Coaching",
+            "crse_id": "044300",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-06-22",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8718",
+            "descr": "Private Equity",
+            "crse_id": "047373",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-04-15",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8721",
+            "descr": "Australia-Local Culture and International Business Expansion",
+            "crse_id": "045658",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-07-16",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8723",
+            "descr": "Shareholder Activism",
+            "crse_id": "045806",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-11-20",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8729",
+            "descr": "Operating Your ETA Business\n\n** available as of 08/01/2026",
+            "crse_id": "048260",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8729",
+            "descr": "Tactical Topics for Entrepreneurship Through Acquisition",
+            "crse_id": "048260",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8732",
+            "descr": "Innovation, Design, and Entrepreneurship in Action",
+            "crse_id": "048261",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8733",
+            "descr": "Creating Value for Stakeholders\n\n** available as of 01/01/2027",
+            "crse_id": "048619",
+            "crse_offer_nbr": "1",
+            "effdt": "2027-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8735",
+            "descr": "Disruptive Innovation: Winning in New Markets and Product Categories",
+            "crse_id": "048228",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8746",
+            "descr": "Alexander Hamilton: Lessons in Management, Strategy, and Leadership",
+            "crse_id": "048229",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8750",
+            "descr": "Managerial Psychology",
+            "crse_id": "014913",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8751",
+            "descr": "Healthcare Finance",
+            "crse_id": "047212",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-11-02",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8755",
+            "descr": "Technology & Ethics",
+            "crse_id": "046871",
+            "crse_offer_nbr": "1",
+            "effdt": "2022-09-29",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8757",
+            "descr": "Pricing Analytics",
+            "crse_id": "045556",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-04-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8758",
+            "descr": "Strategy in the Digital Age",
+            "crse_id": "045557",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-04-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8759",
+            "descr": "Economics of Money and Banking",
+            "crse_id": "045558",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-04-10",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8761",
+            "descr": "Reading Seminar Global Competition",
+            "crse_id": "045659",
+            "crse_offer_nbr": "1",
+            "effdt": "2019-07-16",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8762",
+            "descr": "Getting in the Room Where It Happens",
+            "crse_id": "046100",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8763",
+            "descr": "Gales of Creative Destruction",
+            "crse_id": "046152",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-10-22",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8800",
+            "descr": "Operations Strategy",
+            "crse_id": "014918",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8830",
+            "descr": "Supply Chain Management",
+            "crse_id": "014921",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8860",
+            "descr": "Sustainability and Business Law",
+            "crse_id": "046609",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-11-16",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8920",
+            "descr": "Global Collaboration in an Uncertain World: The Role of Wash DC Institutions",
+            "crse_id": "046177",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-11-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8925",
+            "descr": "What Would I Have Done Differently?",
+            "crse_id": "046462",
+            "crse_offer_nbr": "1",
+            "effdt": "2021-06-15",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8926",
+            "descr": "Business and Climate Change",
+            "crse_id": "046178",
+            "crse_offer_nbr": "1",
+            "effdt": "2020-11-04",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8930",
+            "descr": "Negotiations",
+            "crse_id": "014931",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8989",
+            "descr": "Critical and Creative Thinking in Business",
+            "crse_id": "045327",
+            "crse_offer_nbr": "1",
+            "effdt": "2018-09-12",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "8999",
+            "descr": "Darden Independent Study",
+            "crse_id": "042363",
+            "crse_offer_nbr": "1",
+            "effdt": "2012-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9020",
+            "descr": "Philosophy of Science and the Foundations of Business Ethics I\n\n** available as of 08/01/2026",
+            "crse_id": "040179",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9020",
+            "descr": "Foundations of Business Ethics I",
+            "crse_id": "040179",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9021",
+            "descr": "Philosophy of Science and the Foundations of Business Ethics II\n\n** available as of 01/01/2027",
+            "crse_id": "048156",
+            "crse_offer_nbr": "1",
+            "effdt": "2027-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9021",
+            "descr": "Foundations of Business Ethics II",
+            "crse_id": "048156",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9030",
+            "descr": "Foundations of Business Strategy",
+            "crse_id": "048157",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9330",
+            "descr": "Seminar in Entrepreneurship I",
+            "crse_id": "040181",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-07-09",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9354",
+            "descr": "Entrepreneurship Classics",
+            "crse_id": "048158",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9355",
+            "descr": "DREAM (Designing Research in Entrepreneurship As Method)",
+            "crse_id": "048159",
+            "crse_offer_nbr": "1",
+            "effdt": "2025-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9400",
+            "descr": "Philosophy of Science",
+            "crse_id": "047215",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-11-08",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9730",
+            "descr": "Behavioral Economics: Theory, Methods, and Applications",
+            "crse_id": "048316",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9854",
+            "descr": "Foundations of Management: Pragmatism and Stakeholder Theory",
+            "crse_id": "040751",
+            "crse_offer_nbr": "1",
+            "effdt": "2010-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9856",
+            "descr": "Strategy Doctoral Seminar",
+            "crse_id": "040753",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9861",
+            "descr": "Independent Study",
+            "crse_id": "041618",
+            "crse_offer_nbr": "1",
+            "effdt": "2016-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9865",
+            "descr": "Competitive Dynamics Doctoral Seminar",
+            "crse_id": "047421",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9866",
+            "descr": "Strategy Doctoral Seminar II\n\n** available as of 08/01/2026",
+            "crse_id": "048647",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9867",
+            "descr": "Dynamic Programming",
+            "crse_id": "047425",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9868",
+            "descr": "Moral Psychology & Experimental Methods",
+            "crse_id": "047936",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-12-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9869",
+            "descr": "Ethics, Strategy, & Organization",
+            "crse_id": "047935",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-12-09",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9875",
+            "descr": "Crafting a Dissertation\n\n** available as of 08/01/2026",
+            "crse_id": "048602",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9930",
+            "descr": "Pedagogy & Higher Administration",
+            "crse_id": "015018",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "BUSN",
+            "catalog_nbr": "9999",
+            "descr": "Non-Topical Research, Doctoral",
+            "crse_id": "015021",
+            "crse_offer_nbr": "1",
+            "effdt": "2009-03-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}

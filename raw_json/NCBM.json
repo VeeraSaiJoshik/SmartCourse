@@ -1,0 +1,132 @@
+{
+    "courses": [
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 405",
+            "descr": "McIntire Knowledge Continuum",
+            "crse_id": "042687",
+            "crse_offer_nbr": "1",
+            "effdt": "2013-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 410",
+            "descr": "Professional Human Resources Certification Preparation\n\n** available as of 08/01/2026",
+            "crse_id": "047092",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 410",
+            "descr": "SHRM Learning System and Exam Preparation",
+            "crse_id": "047092",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": true,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 501",
+            "descr": "Higher Education Program for Executive Level Assistants I",
+            "crse_id": "047131",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 502",
+            "descr": "Higher Education Program for Executive Level Assistants II",
+            "crse_id": "025986",
+            "crse_offer_nbr": "1",
+            "effdt": "2023-08-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 510",
+            "descr": "Research Administration Program for Higher Education Professionals I",
+            "crse_id": "047387",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-23",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 511",
+            "descr": "Research Administration Program for Higher Education Professionals II",
+            "crse_id": "047388",
+            "crse_offer_nbr": "1",
+            "effdt": "2024-05-23",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        },
+        {
+            "acad_career": "NOCR",
+            "catalog_nbr": " 700",
+            "descr": "Organizational Leadership Coaching",
+            "crse_id": "048392",
+            "crse_offer_nbr": "1",
+            "effdt": "2026-01-01",
+            "has_open_terms": false,
+            "multipleOfferings": false,
+            "offerings": [
+                {
+                    "crse_offer_nbr": "1",
+                    "careers": []
+                }
+            ]
+        }
+    ]
+}
