@@ -4,33 +4,17 @@ import asyncio
 import aiohttp
 import requests
 from datetime import date
-from pydantic import BaseModel
+from models import CourseDetails
 import json
-
-
-class Offering(BaseModel):
-    crse_offer_nbr: str
-    careers: list[str]
-
-
-class Course(BaseModel):
-    acad_career: str
-    catalog_nbr: str
-    descr: str
-    crse_id: str
-    crse_offer_nbr: str
-    effdt: date
-    has_open_terms: bool
-    multipleOfferings: bool
-    offerings: list[Offering]
+import os
+from tqdm import tqdm
 
 async def fetch(session: aiohttp.ClientSession, url):
     async with session.get(url) as response:
         # Use await response.json() if you're hitting an API
         try :
             return await response.json()
-        except : 
-            print(url)
+        except Exception as e: 
             return {}
 
 def get_clases():
@@ -81,4 +65,49 @@ async def fetch_json_data() :
             with open(f"./raw_json/{safe_name}.json", "w") as file:
                 json.dump(results, file, indent=4)
 
-asyncio.run(fetch_json_data())
+async def fetch_class_json():
+    def get_specific_url(course_id, subj, catalog_number, dte):
+        return f"https://sisuva.admin.virginia.edu/psc/ihprd/UVSS/SA/s/WEBLIB_HCX_CM.H_COURSE_CATALOG.FieldFormula.IScript_CatalogCourseDetails?institution=UVA01&course_id={course_id}&use_catalog_print=Y&effdt={dte}&crse_offer_nbr=1&subject={subj}&catalog_nbr={catalog_number}"
+    json_data = []
+    for file in os.listdir("./raw_json") : 
+        with open(f"./raw_json/{file}", "r") as json_file : 
+            data = json.load(json_file)
+            if "courses" not in data.keys() : 
+                print(file)
+                continue
+            json_data.append((file, data["courses"]))
+    
+    final_courses = []
+    
+    failed = []
+    passed = []
+
+    for subj, courses in tqdm(json_data):
+        async with aiohttp.ClientSession() as session : 
+            tasks = []
+            crses = []
+            urls = []
+            for request in courses : 
+                url = get_specific_url(request["crse_id"], subj.replace(".json", ""), request["catalog_nbr"], request["effdt"])
+                data = fetch(session=session, url=url)
+                tasks.append(data)
+                crses.append(request["catalog_nbr"])
+                urls.append(url)
+            
+            data = await asyncio.gather(*tasks)
+            for raw_json, crse, url in zip(data, crses, urls) :
+                try:
+                    course = CourseDetails.model_validate(raw_json["course_details"])
+                    final_courses.append(course)
+                    passed.append(crse)
+                except Exception as e:
+                    print(f"Validation failed: {crse} Data: {raw_json} Url: {url} {len(failed)/(len(failed) + len(passed))}")
+                    failed.append(url)
+    
+    print(f"Failed: {failed}\nPassed: {passed}")
+    with open("./failed.txt", "w") as file :
+        file.write("\n".join(failed))
+    with open("./final_courses.json", "w") as file:
+        json.dump([c.model_dump(mode="json") for c in final_courses], file, indent=4)
+
+asyncio.run(fetch_class_json())
